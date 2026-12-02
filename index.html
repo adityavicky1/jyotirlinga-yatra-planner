@@ -1,1436 +1,1072 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dwadash Jyotirlinga Yatra &amp; Travel Planner | 12 Sacred Shrines of Lord Shiva</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Cormorant Garamond (Heritage Display) & Plus Jakarta Sans (Clean Modern UI) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-                    },
-                    colors: {
-                        sandstone: {
-                            50: '#FDFBF7',
-                            100: '#F8F2E7',
-                            200: '#EFE3CE',
-                            300: '#E2CCA8',
-                            800: '#4A3728',
-                            900: '#2E2016',
-                        },
-                        saffron: {
-                            50: '#FFF7ED',
-                            100: '#FFEDD5',
-                            500: '#F97316',
-                            600: '#EA580C',
-                            700: '#C2410C',
-                        },
-                        maroon: {
-                            700: '#7C2D12',
-                            800: '#5C1916',
-                            900: '#3D0E0C',
-                            950: '#260706',
-                        },
-                        gold: {
-                            400: '#FBBF24',
-                            500: '#D97706',
-                            600: '#B45309',
-                        }
-                    }
-                }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dwadash Jyotirlinga Yatra — Complete Guide & Travel Planner</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Cinzel', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            sandstone: '#FDF8F2',
+            parchment: '#F6EDE0',
+            saffron: {
+              50: '#FFF8ED',
+              100: '#FFEFD4',
+              500: '#EA580C',
+              600: '#C2410C',
+              700: '#9A3412',
+            },
+            maroon: {
+              800: '#5C1916',
+              900: '#3D0F0D',
+            },
+            gold: {
+              400: '#FBBF24',
+              500: '#D97706',
+              600: '#B45309',
             }
+          }
         }
-    </script>
-    <style>
-        /* Subtle Mandala & Temple Heritage Patterns */
-        .temple-pattern {
-            background-color: #3D0E0C;
-            background-image: radial-gradient(rgba(251, 191, 36, 0.12) 1px, transparent 1px),
-                              radial-gradient(rgba(234, 88, 12, 0.1) 1px, #3D0E0C 1px);
-            background-size: 32px 32px;
-            background-position: 0 0, 16px 16px;
-        }
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-            height: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #F8F2E7;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #D97706;
-            border-radius: 9999px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #B45309;
-        }
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
-    </style>
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #FDF8F2; color: #291D18; }
+    .hero-pattern {
+      background-color: #3D0F0D;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(234, 88, 12, 0.25), transparent 45%),
+        radial-gradient(circle at 80% 30%, rgba(217, 119, 6, 0.22), transparent 50%),
+        linear-gradient(135deg, #3D0F0D 0%, #5C1916 55%, #2B0908 100%);
+    }
+    .card-hover {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px -10px rgba(61, 15, 13, 0.16);
+      border-color: #D97706;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #F6EDE0; }
+    ::-webkit-scrollbar-thumb { background: #C2410C; border-radius: 4px; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff; }
+    }
+  </style>
 </head>
-<body class="bg-sandstone-50 text-sandstone-900 font-sans antialiased selection:bg-saffron-600 selection:text-white">
+<body class="font-sans antialiased selection:bg-saffron-500 selection:text-white">
 
-    <!-- Top Navigation Bar -->
-    <header class="sticky top-0 z-40 bg-sandstone-50/90 backdrop-blur-md border-b border-sandstone-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-            <a href="#" class="flex items-center gap-2.5 group">
-                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-saffron-600 to-maroon-800 flex items-center justify-center text-amber-200 shadow-sm group-hover:scale-105 transition-transform">
-                    <!-- Custom Trishul / Sacred Flame SVG Icon -->
-                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 2v20"/>
-                        <path d="M7 5v4a5 5 0 0 0 10 0V5"/>
-                        <path d="M5 7l2-2 2 2"/>
-                        <path d="M15 7l2-2 2 2"/>
-                        <path d="M10 4l2-2 2 2"/>
-                    </svg>
-                </div>
-                <div>
-                    <span class="font-serif font-bold text-xl sm:text-2xl tracking-tight text-maroon-900 block leading-none">Dwadash Jyotirlinga</span>
-                    <span class="text-[11px] font-medium uppercase tracking-widest text-saffron-700 hidden sm:block">Sacred Yatra &amp; Transit Guide</span>
-                </div>
-            </a>
-
-            <nav class="flex items-center gap-2 sm:gap-4">
-                <a href="#shrines-grid" class="text-sm font-semibold text-sandstone-800 hover:text-saffron-700 px-3 py-2 rounded-lg transition-colors hidden md:inline-block">12 Shrines</a>
-                <button onclick="toggleCircuitDrawer(true)" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold bg-maroon-900 hover:bg-maroon-800 text-amber-100 px-3.5 py-2 rounded-xl shadow-sm transition-all cursor-pointer">
-                    <i data-lucide="route" class="w-4 h-4 text-amber-400"></i>
-                    <span>Yatra Circuits</span>
-                    <span class="bg-saffron-600 text-white text-[10px] px-1.5 py-0.5 rounded-full">5</span>
-                </button>
-                <button onclick="openHostingGuide()" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold bg-sandstone-200/80 hover:bg-sandstone-300/80 text-maroon-900 px-3 py-2 rounded-xl transition-all cursor-pointer" title="Free Hosting Guide">
-                    <i data-lucide="cloud-upload" class="w-4 h-4 text-saffron-700"></i>
-                    <span class="hidden sm:inline">Deploy Free</span>
-                </button>
-            </nav>
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-sandstone/95 backdrop-blur-md border-b border-amber-200/80 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-full bg-gradient-to-br from-saffron-500 to-maroon-800 text-amber-100 flex items-center justify-center font-serif font-bold text-lg shadow-sm">
+          ॐ
+        </span>
+        <div>
+          <span class="font-serif font-bold text-maroon-900 text-base sm:text-lg tracking-wide block leading-none">
+            Dwadash Jyotirlinga
+          </span>
+          <span class="text-[11px] uppercase tracking-widest text-saffron-600 font-semibold">
+            Sacred Guide &amp; Yatra Planner
+          </span>
         </div>
-    </header>
+      </a>
 
-    <!-- Hero Header Section -->
-    <section class="temple-pattern text-sandstone-50 relative overflow-hidden">
-        <!-- Decorative Radial Glow -->
-        <div class="absolute inset-0 bg-gradient-to-b from-maroon-950/60 via-transparent to-maroon-950/90 pointer-events-none"></div>
-        
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
-            <div class="max-w-3xl">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-semibold tracking-wider uppercase mb-4">
-                    <span>ॐ नमः शिवाय</span>
-                    <span class="text-amber-500">•</span>
-                    <span>Complete Pilgrimage Directory</span>
-                </div>
-                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.1]">
-                    Sacred Journey Across the <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-saffron-400 to-amber-200">12 Jyotirlingas</span> of India
-                </h1>
-                <p class="mt-4 text-base sm:text-lg text-sandstone-200 leading-relaxed max-w-2xl">
-                    Explore traditional Puranic sequence, temple darshan protocols, exact Indian Railways station codes, IATA airport hubs, and instant pre-filled flight, train &amp; hotel booking planners.
-                </p>
-            </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-stone-700">
+        <a href="#shrines-grid" class="hover:text-saffron-600 transition">12 Jyotirlingas</a>
+        <a href="#quick-reference" class="hover:text-saffron-600 transition">At-a-Glance Table</a>
+        <a href="#yatra-circuits" class="hover:text-saffron-600 transition">Yatra Circuits</a>
+        <a href="#yatra-tips" class="hover:text-saffron-600 transition">Pilgrimage Tips</a>
+      </nav>
 
-            <!-- Quick Stats Bar -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-8 max-w-4xl">
-                <div class="bg-maroon-950/70 backdrop-blur-sm border border-amber-500/20 rounded-2xl p-3.5 sm:p-4">
-                    <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-400">12</div>
-                    <div class="text-xs sm:text-sm text-sandstone-200 font-medium">Self-Manifested Shrines</div>
-                </div>
-                <div class="bg-maroon-950/70 backdrop-blur-sm border border-amber-500/20 rounded-2xl p-3.5 sm:p-4">
-                    <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-400">8 States</div>
-                    <div class="text-xs sm:text-sm text-sandstone-200 font-medium">From Himalayas to Ocean</div>
-                </div>
-                <div class="bg-maroon-950/70 backdrop-blur-sm border border-amber-500/20 rounded-2xl p-3.5 sm:p-4">
-                    <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-400">1-Click</div>
-                    <div class="text-xs sm:text-sm text-sandstone-200 font-medium">Rail, Flight &amp; Stay Links</div>
-                </div>
-                <div class="bg-maroon-950/70 backdrop-blur-sm border border-amber-500/20 rounded-2xl p-3.5 sm:p-4">
-                    <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-400">5 Circuits</div>
-                    <div class="text-xs sm:text-sm text-sandstone-200 font-medium">Curated Multi-Shrine Routes</div>
-                </div>
-            </div>
+      <div class="flex items-center gap-2">
+        <button onclick="openCircuitsDrawer()" class="px-3.5 py-2 rounded-lg bg-amber-100 hover:bg-amber-200 text-maroon-900 text-xs sm:text-sm font-semibold transition border border-amber-300">
+          Circuit Routes
+        </button>
+        <button onclick="window.print()" class="hidden sm:inline-flex px-3.5 py-2 rounded-lg bg-maroon-900 hover:bg-maroon-800 text-amber-50 text-xs sm:text-sm font-semibold transition">
+          Print Guide
+        </button>
+      </div>
+    </div>
+  </header>
 
-            <!-- Search & Region Filter Control Bar -->
-            <div class="mt-8 bg-sandstone-50 text-sandstone-900 p-3 sm:p-4 rounded-2xl shadow-xl border border-sandstone-200 max-w-5xl">
-                <div class="flex flex-col lg:flex-row gap-3 items-stretch lg:items-center justify-between">
-                    <!-- Live Search Input -->
-                    <div class="relative flex-1">
-                        <i data-lucide="search" class="w-5 h-5 text-saffron-700 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-                        <input 
-                            type="text" 
-                            id="searchInput"
-                            placeholder="Search temple, city, state, station code (e.g., VRL, UJN, BSB) or airport..." 
-                            class="w-full pl-11 pr-10 py-2.5 bg-sandstone-100/80 hover:bg-sandstone-100 focus:bg-white border border-sandstone-300 focus:border-saffron-600 rounded-xl text-sm text-sandstone-900 placeholder-sandstone-800/60 focus:outline-none focus:ring-2 focus:ring-saffron-500/20 transition-all"
-                        >
-                        <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-sandstone-800/60 hover:text-maroon-900 p-1">
-                            <i data-lucide="x" class="w-4 h-4"></i>
-                        </button>
-                    </div>
-
-                    <!-- Region Filter Pills -->
-                    <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 lg:pb-0" id="regionFilters">
-                        <button data-region="All" class="region-pill active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-maroon-900 text-amber-100 shadow-sm cursor-pointer">
-                            All (12)
-                        </button>
-                        <button data-region="West" class="region-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-sandstone-100 text-sandstone-800 hover:bg-sandstone-200 cursor-pointer">
-                            West (5)
-                        </button>
-                        <button data-region="Central" class="region-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-sandstone-100 text-sandstone-800 hover:bg-sandstone-200 cursor-pointer">
-                            Central (2)
-                        </button>
-                        <button data-region="North" class="region-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-sandstone-100 text-sandstone-800 hover:bg-sandstone-200 cursor-pointer">
-                            North (2)
-                        </button>
-                        <button data-region="South" class="region-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-sandstone-100 text-sandstone-800 hover:bg-sandstone-200 cursor-pointer">
-                            South (2)
-                        </button>
-                        <button data-region="East" class="region-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-sandstone-100 text-sandstone-800 hover:bg-sandstone-200 cursor-pointer">
-                            East (1)
-                        </button>
-                    </div>
-                </div>
-            </div>
+  <!-- Hero Section -->
+  <section class="hero-pattern text-amber-50 py-14 sm:py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-200 text-xs font-semibold tracking-wider uppercase mb-5">
+          <span>सौराष्ट्रे सोमनाथं च श्रीशैले मल्लिकार्जुनम्</span>
         </div>
+        <h1 class="font-serif text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-4">
+          Complete Guide to the 12 Sacred Jyotirlingas of Lord Shiva
+        </h1>
+        <p class="text-amber-100/90 text-base sm:text-lg leading-relaxed mb-8">
+          Explore Puranic history, spiritual significance, darshan &amp; aarti timings, regional circuits, and instant rail, flight, and hotel search links for every Jyotirlinga across India.
+        </p>
+
+        <!-- Search & Filter Bar -->
+        <div class="bg-white/95 backdrop-blur rounded-2xl p-3 sm:p-4 shadow-xl text-stone-800 no-print">
+          <div class="flex flex-col md:flex-row gap-3">
+            <div class="relative flex-1">
+              <svg class="w-5 h-5 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+              </svg>
+              <input
+                id="searchInput"
+                type="text"
+                placeholder="Search temple, city, state, railway station (e.g., VRL, BSB), or airport..."
+                class="w-full pl-11 pr-4 py-2.5 rounded-xl border border-stone-200 focus:border-saffron-500 focus:ring-2 focus:ring-saffron-500/20 outline-none text-sm"
+                oninput="filterShrines()"
+              />
+            </div>
+            <div class="flex flex-wrap gap-1.5" id="regionFilters">
+              <button data-region="All" onclick="setRegion('All')" class="region-btn active px-3.5 py-2 rounded-xl text-xs font-bold bg-maroon-900 text-white transition">All (12)</button>
+              <button data-region="West" onclick="setRegion('West')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">West (5)</button>
+              <button data-region="Central" onclick="setRegion('Central')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">Central (2)</button>
+              <button data-region="North" onclick="setRegion('North')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">North (2)</button>
+              <button data-region="East" onclick="setRegion('East')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">East (1)</button>
+              <button data-region="South" onclick="setRegion('South')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">South (2)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+    <!-- Shrines Card Grid -->
+    <section id="shrines-grid">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-saffron-600">Traditional Dwadash Stotram Sequence</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon-900 mt-1">All 12 Jyotirlinga Shrines</h2>
+        </div>
+        <p id="resultCount" class="text-sm font-medium text-stone-600">Showing all 12 sacred shrines</p>
+      </div>
+
+      <div id="cardsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically by JS -->
+      </div>
     </section>
 
-    <!-- Main Content: Jyotirlinga Cards Grid -->
-    <main id="shrines-grid" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+    <!-- Comprehensive At-A-Glance Reference Table -->
+    <section id="quick-reference" class="bg-white rounded-2xl border border-amber-200/80 shadow-sm overflow-hidden">
+      <div class="p-6 sm:p-8 border-b border-amber-100 bg-parchment/60">
+        <span class="text-xs font-bold uppercase tracking-widest text-saffron-600">Structured Pilgrimage Directory</span>
+        <h2 class="font-serif text-2xl font-bold text-maroon-900 mt-1">12 Jyotirlingas — Location, Rail, Airport &amp; Best Season</h2>
+        <p class="text-sm text-stone-600 mt-1">Compare states, nearest railway junctions, airports, and ideal visiting months at a glance. Click any row to open its full story and travel planner.</p>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-maroon-900 text-amber-50 text-xs uppercase tracking-wider">
+              <th class="py-3.5 px-4 font-semibold">#</th>
+              <th class="py-3.5 px-4 font-semibold">Jyotirlinga</th>
+              <th class="py-3.5 px-4 font-semibold">Location &amp; State</th>
+              <th class="py-3.5 px-4 font-semibold">Nearest Railway Station</th>
+              <th class="py-3.5 px-4 font-semibold">Nearest Airport</th>
+              <th class="py-3.5 px-4 font-semibold">Best Season</th>
+              <th class="py-3.5 px-4 font-semibold text-right no-print">Planner</th>
+            </tr>
+          </thead>
+          <tbody id="referenceTableBody" class="divide-y divide-amber-100">
+            <!-- Populated dynamically by JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Regional Yatra Circuits -->
+    <section id="yatra-circuits">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-saffron-600">Smart Multi-Temple Itineraries</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon-900 mt-1">Popular Regional Jyotirlinga Circuits</h2>
+        <p class="text-sm text-stone-600 mt-1">Group nearby Jyotirlingas together into efficient 2-to-5 day road or rail journeys.</p>
+      </div>
+      <div id="circuitsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- Essential Yatra Guidelines -->
+    <section id="yatra-tips" class="bg-parchment rounded-2xl border border-amber-200 p-6 sm:p-8">
+      <h2 class="font-serif text-2xl font-bold text-maroon-900 mb-4">Essential Pilgrimage &amp; Darshan Guidelines</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-stone-700">
+        <div class="bg-white p-5 rounded-xl border border-amber-100">
+          <h3 class="font-bold text-maroon-900 mb-2">1. Official Darshan &amp; Aarti Passes</h3>
+          <p class="leading-relaxed">Special rituals such as <strong>Mahakaleshwar Bhasma Aarti</strong>, <strong>Kashi Vishwanath Sugam Darshan</strong>, and <strong>Kedarnath Yatra Registration</strong> require advance online booking on official temple/state portals.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl border border-amber-100">
+          <h3 class="font-bold text-maroon-900 mb-2">2. Garbhagriha Dress Code</h3>
+          <p class="leading-relaxed">Several shrines (including <strong>Trimbakeshwar, Mahakaleshwar, Somnath, and Rameswaram</strong>) enforce traditional attire—dhoti/kurta for men and saree/salwar-kameez for women—especially for inner sanctum abhishekam.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl border border-amber-100">
+          <h3 class="font-bold text-maroon-900 mb-2">3. Temple Trust &amp; Govt Stays</h3>
+          <p class="leading-relaxed">Alongside private hotels, major trusts like <strong>Somnath Trust, Srisailam Devasthanam, and GMVN (Kedarnath)</strong> offer clean, budget-friendly pilgrim guest houses close to the temple gates.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-maroon-900 text-amber-100/80 py-10 px-4 sm:px-6 lg:px-8 border-t border-amber-900">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div>
+        <span class="font-serif font-bold text-white text-base">ॐ Namah Shivaya</span>
+        <p class="mt-1 text-amber-200/70">Dwadash Jyotirlinga Spiritual Reference &amp; Travel Connectivity Portal.</p>
+      </div>
+      <p class="text-amber-200/70 text-center sm:text-right">
+        Always verify seasonal temple opening dates (especially Kedarnath) and IRCTC/airline schedules before departure.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Shrine Detail & Travel Booking Modal -->
+  <div id="shrineModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/65 backdrop-blur-sm p-3 sm:p-6 overflow-y-auto no-print">
+    <div class="bg-sandstone w-full max-w-4xl rounded-2xl shadow-2xl border border-amber-300 overflow-hidden my-auto max-h-[92vh] flex flex-col">
+      <!-- Modal Header -->
+      <div class="hero-pattern px-6 py-5 text-white flex items-start justify-between gap-4 shrink-0">
+        <div>
+          <div class="flex items-center gap-2 text-xs uppercase tracking-widest text-amber-300 font-bold mb-1">
+            <span id="modalOrderBadge">Jyotirlinga #1</span>
+            <span>•</span>
+            <span id="modalRegionBadge">West India</span>
+          </div>
+          <h3 id="modalTitle" class="font-serif text-2xl sm:text-3xl font-bold text-white">Somnath Jyotirlinga</h3>
+          <p id="modalSubtitle" class="text-sm text-amber-100/90 mt-0.5">Prabhas Patan, Veraval, Gujarat</p>
+        </div>
+        <button onclick="closeModal()" class="p-2 rounded-lg bg-white/10 hover:bg-white/20 text-white transition" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Navigation Tabs -->
+      <div class="bg-parchment px-6 border-b border-amber-200 flex gap-2 overflow-x-auto shrink-0">
+        <button onclick="switchModalTab('guide')" id="tab-guide" class="modal-tab active py-3.5 px-4 text-xs sm:text-sm font-bold border-b-2 border-saffron-600 text-maroon-900 whitespace-nowrap">
+          1. Puranic Story &amp; Darshan Guide
+        </button>
+        <button onclick="switchModalTab('travel')" id="tab-travel" class="modal-tab py-3.5 px-4 text-xs sm:text-sm font-bold border-b-2 border-transparent text-stone-600 hover:text-maroon-900 whitespace-nowrap">
+          2. Rail &amp; Flight Booking
+        </button>
+        <button onclick="switchModalTab('hotels')" id="tab-hotels" class="modal-tab py-3.5 px-4 text-xs sm:text-sm font-bold border-b-2 border-transparent text-stone-600 hover:text-maroon-900 whitespace-nowrap">
+          3. Hotel &amp; Dharamshala Search
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 overflow-y-auto space-y-6 flex-1" id="modalBody">
+        <!-- Tab 1: Temple & Darshan Guide -->
+        <div id="panel-guide" class="space-y-5">
+          <div class="bg-amber-50 border-l-4 border-saffron-500 p-4 rounded-r-xl">
+            <p class="text-xs font-bold uppercase tracking-wider text-saffron-700 mb-1">Sacred Shloka Reference</p>
+            <p id="modalShloka" class="font-serif text-sm sm:text-base text-maroon-900 font-semibold"></p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
+              <h4 class="font-serif font-bold text-maroon-900 text-base mb-2">Mythology &amp; Spiritual Significance</h4>
+              <p id="modalSignificance" class="text-sm text-stone-700 leading-relaxed"></p>
+            </div>
+            <div class="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
+              <h4 class="font-serif font-bold text-maroon-900 text-base mb-2">History &amp; Architecture</h4>
+              <p id="modalHistory" class="text-sm text-stone-700 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="bg-white p-4 rounded-xl border border-amber-100">
+              <span class="text-xs font-bold uppercase text-saffron-600 block">Darshan &amp; Aarti Timings</span>
+              <p id="modalTimings" class="text-sm font-medium text-stone-800 mt-1"></p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-amber-100">
+              <span class="text-xs font-bold uppercase text-saffron-600 block">Best Time &amp; Festivals</span>
+              <p id="modalFestivals" class="text-sm font-medium text-stone-800 mt-1"></p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-amber-100">
+              <span class="text-xs font-bold uppercase text-saffron-600 block">Dress Code &amp; Rituals</span>
+              <p id="modalDressCode" class="text-sm font-medium text-stone-800 mt-1"></p>
+            </div>
+          </div>
+
+          <div class="bg-white p-4 rounded-xl border border-amber-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-900">Dwadash Jyotirlinga Directory</h2>
-                <p class="text-sm text-sandstone-800/80 mt-1">Arranged in traditional Dwadash Jyotirlinga Stotram sequence with live transit &amp; stay tools.</p>
+              <span class="text-xs font-bold uppercase text-stone-500 block">Nearby Sacred Spots</span>
+              <p id="modalNearby" class="text-sm text-stone-800 font-medium mt-0.5"></p>
             </div>
-            <div class="flex items-center gap-3">
-                <span id="resultsCount" class="text-xs font-semibold uppercase tracking-wider px-3 py-1.5 rounded-lg bg-sandstone-200/70 text-maroon-900">
-                    Showing 12 of 12 Shrines
-                </span>
-            </div>
+            <a id="modalOfficialLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-maroon-900 hover:bg-maroon-800 text-white text-xs font-bold shrink-0 transition">
+              Official Temple Portal
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 3h7v7m0-7L10 14" /></svg>
+            </a>
+          </div>
         </div>
 
-        <!-- Cards Grid -->
-        <div id="jyotirlingaGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Rendered dynamically via JS -->
+        <!-- Tab 2: Rail & Air Connectivity -->
+        <div id="panel-travel" class="hidden space-y-5">
+          <div class="bg-white p-4 rounded-xl border border-amber-200 flex flex-col sm:flex-row gap-4 items-end">
+            <div class="flex-1 w-full">
+              <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Your Origin City / Station / Airport</label>
+              <input id="originCityInput" type="text" value="Mumbai" placeholder="e.g., Delhi, Mumbai, Surat, Bengaluru" oninput="updateBookingLinks()" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm focus:border-saffron-500 outline-none" />
+            </div>
+            <div class="w-full sm:w-44">
+              <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Journey Date</label>
+              <input id="travelDateInput" type="date" onchange="updateBookingLinks()" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm focus:border-saffron-500 outline-none" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- Rail Card -->
+            <div class="bg-white p-5 rounded-xl border border-amber-200 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-md bg-blue-50 text-blue-800 text-xs font-bold">RAIL CONNECTIVITY</span>
+                <span id="modalRailCode" class="font-mono text-xs font-bold bg-stone-100 px-2 py-1 rounded text-stone-700">VRL</span>
+              </div>
+              <h4 id="modalRailStation" class="font-bold text-maroon-900 text-base">Veraval Junction (VRL)</h4>
+              <p id="modalRailDetails" class="text-sm text-stone-600 leading-relaxed"></p>
+              <div class="pt-2 flex flex-wrap gap-2">
+                <a id="btnIrctc" href="https://www.irctc.co.in/nget/train-search" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold transition">
+                  Book on IRCTC
+                </a>
+                <a id="btnConfirmTkt" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-bold transition">
+                  Check Trains (ConfirmTkt)
+                </a>
+              </div>
+            </div>
+
+            <!-- Air Card -->
+            <div class="bg-white p-5 rounded-xl border border-amber-200 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-md bg-sky-50 text-sky-800 text-xs font-bold">AIR CONNECTIVITY</span>
+                <span id="modalAirCode" class="font-mono text-xs font-bold bg-stone-100 px-2 py-1 rounded text-stone-700">DIU / RAJ</span>
+              </div>
+              <h4 id="modalAirport" class="font-bold text-maroon-900 text-base">Diu Airport (DIU)</h4>
+              <p id="modalAirDetails" class="text-sm text-stone-600 leading-relaxed"></p>
+              <div class="pt-2 flex flex-wrap gap-2">
+                <a id="btnGoogleFlights" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-saffron-600 hover:bg-saffron-700 text-white text-xs font-bold transition">
+                  Search Google Flights
+                </a>
+                <a id="btnSkyscanner" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-bold transition">
+                  Compare on Skyscanner
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-parchment p-4 rounded-xl border border-amber-200 text-sm text-stone-700">
+            <strong class="text-maroon-900">Last-Mile Road &amp; Local Transit:</strong>
+            <span id="modalRoadDetails"></span>
+          </div>
         </div>
 
-        <!-- Empty Search State -->
-        <div id="emptyState" class="hidden text-center py-16 px-4 bg-white rounded-3xl border border-sandstone-200 shadow-sm">
-            <div class="w-14 h-14 rounded-2xl bg-saffron-100 text-saffron-700 flex items-center justify-center mx-auto mb-4">
-                <i data-lucide="compass" class="w-7 h-7"></i>
+        <!-- Tab 3: Hotel & Stay Finder -->
+        <div id="panel-hotels" class="hidden space-y-5">
+          <div class="bg-white p-4 rounded-xl border border-amber-200 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Check-in Date</label>
+              <input id="checkInInput" type="date" onchange="updateBookingLinks()" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm focus:border-saffron-500 outline-none" />
             </div>
-            <h3 class="font-serif text-2xl font-bold text-maroon-900">No Sacred Shrines Found</h3>
-            <p class="text-sm text-sandstone-800/80 max-w-md mx-auto mt-2">
-                No Jyotirlinga matches your current search query or region filter. Try searching by state (e.g., "Maharashtra", "Gujarat") or station code.
-            </p>
-            <button onclick="resetAllFilters()" class="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-sm font-semibold transition-colors cursor-pointer">
-                <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
-                Reset Filters
+            <div>
+              <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Check-out Date</label>
+              <input id="checkOutInput" type="date" onchange="updateBookingLinks()" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm focus:border-saffron-500 outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Guests</label>
+              <select id="guestsSelect" onchange="updateBookingLinks()" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm focus:border-saffron-500 outline-none bg-white">
+                <option value="2">2 Adults</option>
+                <option value="4">2 Adults, 2 Children</option>
+                <option value="1">1 Solo Pilgrim</option>
+                <option value="6">Group / Family (6)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="bg-white p-5 rounded-xl border border-amber-200 space-y-4">
+            <div>
+              <h4 class="font-serif font-bold text-maroon-900 text-base">Recommended Stay Areas &amp; Pilgrim Bhavans</h4>
+              <p id="modalStayInfo" class="text-sm text-stone-700 mt-1 leading-relaxed"></p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
+              <a id="btnGoogleHotels" href="#" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center p-3.5 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-center transition">
+                <span class="font-bold text-sm">Google Hotels</span>
+                <span class="text-[11px] text-amber-100 mt-0.5">Compare live rates</span>
+              </a>
+              <a id="btnMakeMyTrip" href="#" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center p-3.5 rounded-xl bg-maroon-900 hover:bg-maroon-800 text-white text-center transition">
+                <span class="font-bold text-sm">MakeMyTrip</span>
+                <span class="text-[11px] text-amber-200 mt-0.5">Hotels &amp; Homestays</span>
+              </a>
+              <a id="btnBookingCom" href="#" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center p-3.5 rounded-xl bg-blue-900 hover:bg-blue-950 text-white text-center transition">
+                <span class="font-bold text-sm">Booking.com</span>
+                <span class="text-[11px] text-blue-200 mt-0.5">Free cancellation stays</span>
+              </a>
+              <a id="btnTrustStay" href="#" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center p-3.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-maroon-900 border border-amber-300 text-center transition">
+                <span class="font-bold text-sm">Temple / Govt Stay</span>
+                <span class="text-[11px] text-stone-700 mt-0.5">Bhavans &amp; Yatri Niwas</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Circuits Slide-over Drawer -->
+  <div id="circuitsDrawer" class="fixed inset-0 z-50 hidden justify-end bg-black/50 backdrop-blur-xs no-print">
+    <div class="bg-sandstone w-full max-w-lg h-full shadow-2xl border-l border-amber-200 flex flex-col">
+      <div class="hero-pattern px-6 py-5 text-white flex items-center justify-between">
+        <div>
+          <span class="text-xs uppercase tracking-widest text-amber-300 font-bold">Multi-Temple Planning</span>
+          <h3 class="font-serif text-xl font-bold">Regional Yatra Circuits</h3>
+        </div>
+        <button onclick="closeCircuitsDrawer()" class="p-2 rounded-lg bg-white/10 hover:bg-white/20 text-white">✕</button>
+      </div>
+      <div id="drawerCircuitsList" class="p-6 overflow-y-auto space-y-4 flex-1">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const JYOTIRLINGAS = [
+      {
+        id: "somnath",
+        order: 1,
+        name: "Somnath Jyotirlinga",
+        city: "Prabhas Patan, Veraval",
+        state: "Gujarat",
+        region: "West",
+        tagline: "The Eternal Shrine on the Arabian Sea",
+        shloka: "सौराष्ट्रे सोमनाथं च — Saurashtre Somnatham Cha",
+        significance: "Revered as the first of the twelve Jyotirlingas. According to the Shiva Purana, Soma (the Moon God) performed intense penance here at Prabhas Kshetra to regain his luster after Daksha's curse, and Lord Shiva manifested as an infinite column of light.",
+        history: "Destroyed and rebuilt multiple times across centuries, the present temple was reconstructed in the Chalukya (Maru-Gurjara) style of architecture in 1951 under the initiative of Sardar Vallabhbhai Patel, featuring the famous Bana Stambha pointing unobstructed toward the South Pole.",
+        timings: "6:00 AM – 9:30 PM (Aartis at 7:00 AM, 12:00 PM & 7:00 PM; Light & Sound show at 8:00 PM)",
+        festivals: "October to March; Maha Shivaratri & Kartik Purnima",
+        dressCode: "Modest traditional wear; leather items, mobile phones, and cameras must be deposited in free lockers outside.",
+        nearby: "Bhalka Tirth, Triveni Sangam, Gita Mandir, Gir National Park (45 km)",
+        railStation: "Veraval Junction",
+        railCode: "VRL",
+        railDetails: "Veraval Junction (VRL) is just 6 km from the temple with direct trains from Ahmedabad, Rajkot, Mumbai, and Pune.",
+        airport: "Diu Airport (DIU) / Rajkot Hirasar (HSR)",
+        airCode: "DIU / HSR",
+        airDetails: "Diu Airport (85 km / ~2 hrs) has regional flights from Mumbai/Ahmedabad; Rajkot International Airport (195 km) offers wider national connectivity.",
+        roadDetails: "Well-connected via NH-51 coastal highway from Dwarka (235 km, ~4.5 hrs) and Ahmedabad (410 km, ~7.5 hrs).",
+        stayInfo: "Stay near Temple Chowk or Veraval Bypass. Shree Somnath Trust operates Sagar Darshan, Lilavati, and Maheshwari Bhavans right near the temple.",
+        officialUrl: "https://somnath.org/",
+        trustStayUrl: "https://somnath.org/"
+      },
+      {
+        id: "mallikarjuna",
+        order: 2,
+        name: "Mallikarjuna Jyotirlinga",
+        city: "Srisailam, Nandyal District",
+        state: "Andhra Pradesh",
+        region: "South",
+        tagline: "Kailash of the South on Nallamala Hills",
+        shloka: "श्रीशैले मल्लिकार्जुनम् — Shrishaile Mallikarjunam",
+        significance: "Uniquely venerated as both a Jyotirlinga (Lord Shiva as Mallikarjuna) and one of the 18 Maha Shakti Peethas (Goddess Parvati as Bhramarambika). Legend tells that Shiva and Parvati stayed at Shri Parvata to console their son Kartikeya.",
+        history: "Mentioned in ancient texts and patronized by the Satavahanas, Ikshvakus, Pallavas, Chalukyas, Kakatiyas, and Vijayanagara rulers (especially King Harihara Raya and Krishnadevaraya), showcasing towering gopurams and intricate stone reliefs.",
+        timings: "4:30 AM – 3:30 PM & 6:00 PM – 10:00 PM (Sparsha Darshan slots require online booking)",
+        festivals: "October to March; Maha Shivaratri Brahmotsavams & Ugadi",
+        dressCode: "Strict traditional dress for Sparsha Darshan (Dhoti/Uttariyam for men; Saree/Salwar with dupatta for women).",
+        nearby: "Bhramaramba Devi Temple, Sakshi Ganapati, Pathala Ganga Ropeway, Srisailam Dam",
+        railStation: "Markapur Road / Kurnool City",
+        railCode: "MRK / KRNT",
+        railDetails: "Markapur Road (85 km) and Kurnool City (190 km) are the closest railheads; most pilgrims travel via Hyderabad (Secunderabad).",
+        airport: "Rajiv Gandhi International Airport, Hyderabad",
+        airCode: "HYD",
+        airDetails: "Hyderabad Airport (215 km / ~4.5–5 hrs drive through the scenic Nallamala Tiger Reserve ghat road) is the primary gateway.",
+        roadDetails: "TGSRTC and APSRTC run frequent AC and express buses from Hyderabad (MGBS / JBS) directly to Srisailam.",
+        stayInfo: "Srisailam Devasthanam maintains several Choultris and AC cottages within walking distance of the temple, alongside private hotels on Sunnipenta road.",
+        officialUrl: "https://www.srisailadevasthanam.org/",
+        trustStayUrl: "https://www.srisailadevasthanam.org/"
+      },
+      {
+        id: "mahakaleshwar",
+        order: 3,
+        name: "Mahakaleshwar Jyotirlinga",
+        city: "Ujjain",
+        state: "Madhya Pradesh",
+        region: "Central",
+        tagline: "The Dakshinamukhi Lord of Time & Eternity",
+        shloka: "उज्जयिन्यां महाकालम् — Ujjayinyam Mahakalam",
+        significance: "The only Jyotirlinga facing south (Dakshinamukhi), signifying lordship over death and time (Kaal). The lingam is believed to be Swayambhu (self-manifested), deriving power from within itself.",
+        history: "Situated beside Rudra Sagar in ancient Avantika (Ujjain), the shrine was rebuilt in the 18th century by Maratha general Ranoji Shinde and expanded dramatically in recent years with the grand Mahakal Lok corridor.",
+        timings: "4:00 AM – 11:00 PM (Bhasma Aarti at 4:00 AM requires advance online registration)",
+        festivals: "October to March; Maha Shivaratri, Shravan Somwar & Nag Panchami",
+        dressCode: "Dhoti-sola for men and saree for women are mandatory for Bhasma Aarti and Garbhagriha entry.",
+        nearby: "Mahakal Lok Corridor, Harsiddhi Mata Shakti Peetha, Kal Bhairav Temple, Ram Ghat (Shipra River)",
+        railStation: "Ujjain Junction",
+        railCode: "UJN",
+        railDetails: "Ujjain Junction (UJN) is just 2 km from the temple with major trains from Delhi, Mumbai, Surat, Jaipur, and Varanasi.",
+        airport: "Devi Ahilya Bai Holkar Airport, Indore",
+        airCode: "IDR",
+        airDetails: "Indore Airport (55 km / ~1 hr 15 min) offers frequent direct flights across all major Indian metros.",
+        roadDetails: "Connected via smooth 4-lane highways from Indore (55 km), Bhopal (190 km), and Ahmedabad (400 km).",
+        stayInfo: "Stay around Mahakal Corridor, Harsiddhi Marg, or Freeganj. Shri Mahakaleshwar Bhakt Niwas offers clean trust rooms near the temple.",
+        officialUrl: "https://shrimahakaleshwar.com/",
+        trustStayUrl: "https://shrimahakaleshwar.com/"
+      },
+      {
+        id: "omkareshwar",
+        order: 4,
+        name: "Omkareshwar Jyotirlinga",
+        city: "Mandhata Island, Khandwa District",
+        state: "Madhya Pradesh",
+        region: "Central",
+        tagline: "Sacred Island Shaped Like the Cosmic Symbol 'Om'",
+        shloka: "ओंकारममलेश्वरम् — Omkaram-Amaleshwaram",
+        significance: "Located on Mandhata Island where the Narmada and Kaveri rivers meet, naturally shaped like the sacred Hindu symbol 'ॐ'. Pilgrims worship both Omkareshwar on the island and Mamleshwar (Amareshwar) on the south bank to complete the yatra.",
+        history: "Boasts a rich medieval heritage under the Paramara rulers and Holkar dynasty, featuring intricately carved stone pillars, multi-storied halls, and ancient ghats along the Narmada.",
+        timings: "5:00 AM – 9:30 PM (Madhyahna Bhog Aarti at 12:20 PM; Shayan Aarti at 8:30 PM)",
+        festivals: "October to March; Maha Shivaratri, Kartik Purnima & Narmada Jayanti",
+        dressCode: "Traditional modest attire; footbridges and boat ferries connect the mainland to Mandhata Island.",
+        nearby: "Mamleshwar Temple, Siddhanath Temple, Narmada Parikrama Ghats, Maheshwar Fort (65 km)",
+        railStation: "Omkareshwar Road / Khandwa Junction",
+        railCode: "OM / KNW",
+        railDetails: "Khandwa Junction (72 km) is a major broad-gauge rail hub; Indore Junction (78 km) is also widely used.",
+        airport: "Devi Ahilya Bai Holkar Airport, Indore",
+        airCode: "IDR",
+        airDetails: "Indore Airport (82 km / ~2 hrs) is the nearest airport, making Ujjain + Omkareshwar an easy 2-day twin circuit.",
+        roadDetails: "Accessible via Indore–Icchapur highway through scenic Vindhya ghat roads.",
+        stayInfo: "Stay near Mamleshwar Ghat, New Bridge area, or MP Tourism's Narmada Resort right overlooking the river.",
+        officialUrl: "https://shriomkareshwar.org/",
+        trustStayUrl: "https://shriomkareshwar.org/"
+      },
+      {
+        id: "baidyanath",
+        order: 5,
+        name: "Baidyanath Jyotirlinga",
+        city: "Deoghar",
+        state: "Jharkhand",
+        region: "East",
+        tagline: "Baba Dham — Lord of Healing & Devotion",
+        shloka: "परल्यां वैद्यनाथं च — Paralyam Vaidyanatham Cha",
+        significance: "Known as Baba Baidyanath Dham, where Ravana offered his ten heads in severe penance until Shiva appeared as a Vaidya (divine physician) to heal him. The complex also houses a revered Shakti Peetha.",
+        history: "The central 72-foot lotus-crowned shikhara is surrounded by 21 subsidiary temples within a single courtyard. Every Shravan, millions of Kanwariyas walk over 100 km carrying Ganga water from Sultanganj.",
+        timings: "4:00 AM – 3:30 PM & 6:00 PM – 9:00 PM (Shringar Puja at night)",
+        festivals: "October to March (and July–August for Shravani Mela); Maha Shivaratri",
+        dressCode: "Modest Indian wear; heavy rush during Shravan and Mondays—arrive early morning.",
+        nearby: "Basukinath Temple (43 km), Naulakha Mandir, Tapovan Caves, Trikut Pahar",
+        railStation: "Jasidih Junction / Baidyanathdham",
+        railCode: "JSME / BDME",
+        railDetails: "Jasidih Junction (8 km) lies on the main Howrah–Patna–Delhi rail line with dozens of superfast trains daily; Baidyanathdham station is 1 km away.",
+        airport: "Deoghar Airport (DGH)",
+        airCode: "DGH",
+        airDetails: "Deoghar International Airport (12 km / ~25 mins) operates direct flights from Kolkata, Delhi, Patna, and Ranchi.",
+        roadDetails: "Connected by road to Patna (250 km), Ranchi (250 km), and Kolkata (320 km).",
+        stayInfo: "Numerous hotels, dharamshalas, and Jharkhand Tourism's Baidyanath Vihar are located around Tower Chowk and temple lanes.",
+        officialUrl: "https://babadham.org/",
+        trustStayUrl: "https://tourism.jharkhand.gov.in/"
+      },
+      {
+        id: "bhimashankar",
+        order: 6,
+        name: "Bhimashankar Jyotirlinga",
+        city: "Khed Taluka, Pune District",
+        state: "Maharashtra",
+        region: "West",
+        tagline: "Sahyadri Forest Sanctuary at the Source of River Bhima",
+        shloka: "डाकिन्यां भीमशङ्करम् — Dakinyam Bhimashankaram",
+        significance: "Set amidst misty Sahyadri hills where Lord Shiva vanquished the demon Bhima (son of Kumbhakarna). Sweat pouring from Shiva's body after the cosmic battle formed the Bhima River.",
+        history: "Built in traditional Nagara style from black basalt stone, with major 18th-century additions by Nana Phadnavis, including the iconic Portuguese-cast temple bell.",
+        timings: "4:30 AM – 9:30 PM (Madhyahna Aarti at 12:00 PM; Shringar Aarti at 7:30 PM)",
+        festivals: "October to May (Monsoon offers lush waterfalls & mist); Maha Shivaratri",
+        dressCode: "Modest attire; temple steps descend into a valley, so wear comfortable footwear.",
+        nearby: "Bhimashankar Wildlife Sanctuary (home to the Giant Indian Squirrel), Hanuman Lake, Gupt Bhimashankar",
+        railStation: "Pune Junction / Karjat",
+        railCode: "PUNE / KJT",
+        railDetails: "Pune Junction (110 km) is the best-connected major railhead; Karjat (168 km via road, closer by trek) serves Mumbai travelers.",
+        airport: "Pune International Airport",
+        airCode: "PNQ",
+        airDetails: "Pune Airport (105 km / ~3 hrs via Rajgurunagar–Manchar) is the closest airport.",
+        roadDetails: "Direct MSRTC buses and taxis operate from Pune (Shivajinagar) and Mumbai (215 km via Kalyan–Murbad–Manchar).",
+        stayInfo: "MTDC Bhimashankar Resort, forest eco-stays, and local lodges are available near the bus stand.",
+        officialUrl: "https://bhimashankar.in/",
+        trustStayUrl: "https://www.maharashtratourism.gov.in/"
+      },
+      {
+        id: "rameshwaram",
+        order: 7,
+        name: "Ramanathaswamy Jyotirlinga",
+        city: "Rameswaram, Pamban Island",
+        state: "Tamil Nadu",
+        region: "South",
+        tagline: "Sacred Island Shrine of Lord Rama's Consecration",
+        shloka: "सेतुबन्धे तु रामेशम् — Setubandhe Tu Ramesham",
+        significance: "Consecrated by Lord Rama before crossing to Lanka to absolve the sin of Brahmahatya after defeating Ravana. Houses two lingams: Ramalingam (shaped from sand by Sita) and Vishwalingam (brought from Kailash by Hanuman).",
+        history: "Renowned across the world for having the longest pillared temple corridor (1,212 granite pillars) and 22 sacred Theerthams (holy wells) inside the temple complex.",
+        timings: "5:00 AM – 1:00 PM & 3:00 PM – 9:00 PM (Spadika Linga Darshan at 5:00 AM)",
+        festivals: "October to April; Maha Shivaratri, Thirukalyanam & Thai Amavasya",
+        dressCode: "Strict traditional dress code; dry clothes required after bathing in the 22 sacred Theerthams.",
+        nearby: "Agni Theertham, Dhanushkodi Ghost Town & Arichal Munai, Pamban Bridge, APJ Abdul Kalam Memorial",
+        railStation: "Rameswaram Railway Station",
+        railCode: "RMM",
+        railDetails: "Rameswaram Station (2 km from the temple) connects via the iconic Pamban sea bridge to Madurai, Chennai, Kashi, and Okha.",
+        airport: "Madurai Airport",
+        airCode: "IXM",
+        airDetails: "Madurai Airport (175 km / ~3 hrs via NH-87) is the nearest airport with flights from Chennai, Bengaluru, Mumbai, and Hyderabad.",
+        roadDetails: "Connected to mainland Tamil Nadu via the Indira Gandhi Road Bridge across the Palk Strait.",
+        stayInfo: "Stay near Agni Theertham (East Gate) or West Car Street; Tamil Nadu Tourism (TTDC) Hotel Tamilnadu sits right on the seafront.",
+        officialUrl: "https://rameswaramtemple.tnhrce.in/",
+        trustStayUrl: "https://www.ttdconline.com/"
+      },
+      {
+        id: "nageshwar",
+        order: 8,
+        name: "Nageshwar Jyotirlinga",
+        city: "Daarukavanam, Near Dwarka",
+        state: "Gujarat",
+        region: "West",
+        tagline: "Protector from All Poisons & Negativity",
+        shloka: "नागेशं दारुकावने — Nagesham Darukavane",
+        significance: "Located between Gomati Dwarka and Beyt Dwarka in ancient Darukavana. Lord Shiva defeated the demon Daruka here to rescue his ardent devotee Supriya, promising to reside eternally as Nageshwar.",
+        history: "Famous for its colossal 85-foot (25-meter) towering statue of a seated Lord Shiva visible from afar, set amidst peaceful coastal plains.",
+        timings: "6:00 AM – 12:30 PM & 5:00 PM – 9:30 PM (Abhishekam until 12:30 PM)",
+        festivals: "October to March; Maha Shivaratri & Shravan Month",
+        dressCode: "Men must remove upper garments (shirt/vest) to enter the Garbhagriha for direct lingam abhishekam.",
+        nearby: "Dwarkadhish Temple (17 km), Rukmini Devi Temple, Beyt Dwarka Island, Shivrajpur Blue Flag Beach",
+        railStation: "Dwarka Railway Station",
+        railCode: "DWK",
+        railDetails: "Dwarka Station (17 km) is well-connected to Ahmedabad, Mumbai, Delhi, Howrah, and Rameswaram.",
+        airport: "Jamnagar Airport / Rajkot Hirasar",
+        airCode: "JGA / HSR",
+        airDetails: "Jamnagar Airport (125 km / ~2.5 hrs) has direct flights from Mumbai and Hyderabad; Rajkot Airport is 235 km away.",
+        roadDetails: "Easily covered in a half-day cab or auto circuit from Dwarka town along the Okha highway.",
+        stayInfo: "Most pilgrims base themselves in Dwarka town (17 km away) near Dwarkadhish Temple or Bhadkeshwar seafront.",
+        officialUrl: "https://gujarattourism.com/",
+        trustStayUrl: "https://booking.gujarattourism.com/"
+      },
+      {
+        id: "kashi-vishwanath",
+        order: 9,
+        name: "Kashi Vishwanath Jyotirlinga",
+        city: "Varanasi (Kashi)",
+        state: "Uttar Pradesh",
+        region: "North",
+        tagline: "Lord of the Universe in the Eternal City of Light",
+        shloka: "वाराणस्यां तु विश्वेशम् — Varanasyam Tu Vishvesham",
+        significance: "Standing on the western bank of the sacred Ganga in Kashi—the city of moksha—where Lord Shiva is said to whisper the Taraka Mantra into the ears of the departing.",
+        history: "Rebuilt in 1780 by Maharani Ahilyabai Holkar of Indore and gilded with gold plating donated by Maharaja Ranjit Singh in 1835. Now seamlessly linked to Lalita Ghat via the Kashi Vishwanath Dham Corridor.",
+        timings: "3:00 AM – 11:00 PM (Mangala Aarti at 3:00 AM; Sapta Rishi Aarti at 7:00 PM)",
+        festivals: "October to March; Dev Deepawali, Maha Shivaratri & Rangbhari Ekadashi",
+        dressCode: "Traditional attire; mobile phones, smartwatches, belts, and bags are strictly prohibited inside the corridor.",
+        nearby: "Dashashwamedh Ghat (Ganga Aarti), Manikarnika Ghat, Kal Bhairav Temple, Sarnath (10 km)",
+        railStation: "Varanasi Junction (Cantt) / Banaras",
+        railCode: "BSB / BSBS",
+        railDetails: "Varanasi Junction (4 km) and Banaras Station (5 km) are major rail hubs with Vande Bharat and superfast trains across India.",
+        airport: "Lal Bahadur Shastri International Airport, Varanasi",
+        airCode: "VNS",
+        airDetails: "Varanasi Airport (25 km / ~50 mins) offers direct flights to Delhi, Mumbai, Bengaluru, Hyderabad, Kolkata, and Kathmandu.",
+        roadDetails: "Auto-rickshaws and e-rickshaws drop pilgrims at Godowlia or Maidagin, followed by a short walk into the pedestrian temple zone.",
+        stayInfo: "Stay near Godowlia, Assi Ghat, or Dashashwamedh for walking access to the ghats, or Cantonment for quieter modern hotels.",
+        officialUrl: "https://www.shrikashivishwanath.org/",
+        trustStayUrl: "https://www.shrikashivishwanath.org/"
+      },
+      {
+        id: "trimbakeshwar",
+        order: 10,
+        name: "Trimbakeshwar Jyotirlinga",
+        city: "Trimbak, Nashik District",
+        state: "Maharashtra",
+        region: "West",
+        tagline: "Three-Faced Jyotirlinga at the Origin of River Godavari",
+        shloka: "त्र्यम्बकं गौतमीतटे — Tryambakam Gautami-Tate",
+        significance: "Unique for its lingam featuring three faces embodying Brahma, Vishnu, and Mahesh, set inside a depression crowned with a jeweled tiara. Located at the foothills of Brahmagiri where Sage Gautama brought down the River Godavari.",
+        history: "Constructed in classic Peshwa-Hemadpanthi black basalt architecture by Peshwa Balaji Baji Rao (Nanasaheb) in the 18th century, featuring a grand Kushavarta sacred kund.",
+        timings: "5:30 AM – 9:00 PM (Golden Crown Darshan on Mondays 4:30 PM – 5:30 PM)",
+        festivals: "July to March; Maha Shivaratri, Shravan Somwar & Simhastha Kumbh Mela",
+        dressCode: "Sovale (silk dhoti) is compulsory for men entering the inner sanctum for puja; modest attire for general darshan.",
+        nearby: "Brahmagiri Hill (Godavari Origin), Kushavarta Kund, Anjaneri Hills, Panchavati Nashik (28 km)",
+        railStation: "Nashik Road Railway Station",
+        railCode: "NK",
+        railDetails: "Nashik Road Station (38 km) lies on the busy Mumbai–Bhusawal–Howrah/Delhi main line.",
+        airport: "Nashik Airport (Ozar) / Mumbai (BOM)",
+        airCode: "ISK / BOM",
+        airDetails: "Nashik Ozar Airport (50 km) has flights from Delhi, Hyderabad, Indore, and Ahmedabad; Mumbai Airport (175 km / ~3.5 hrs) offers global connectivity.",
+        roadDetails: "Regular city buses and cabs connect Nashik CBS and Nashik Road to Trimbakeshwar (28 km).",
+        stayInfo: "Stay near Trimbak Temple road for early morning pujas or in Nashik city (28 km) for broader hotel choices.",
+        officialUrl: "https://www.trimbakeshwartrust.com/",
+        trustStayUrl: "https://www.trimbakeshwartrust.com/"
+      },
+      {
+        id: "kedarnath",
+        order: 11,
+        name: "Kedarnath Jyotirlinga",
+        city: "Rudraprayag District (Garhwal Himalayas)",
+        state: "Uttarakhand",
+        region: "North",
+        tagline: "Highest Himalayan Jyotirlinga Amidst Snow Peaks",
+        shloka: "हिमालये तु केदारम् — Himalaya Tu Kedaram",
+        significance: "Perched at 3,583 m (11,755 ft) near the Mandakini River, where the Pandavas sought Shiva's forgiveness after Kurukshetra. Shiva eluded them in the form of a bull; his hump surfaced at Kedarnath.",
+        history: "Built of massive interlocking grey granite slabs attributed to the Pandavas and revived by Adi Shankaracharya in the 8th century. Open seasonally for 6 months (Akshaya Tritiya in April/May to Bhai Dooj in Oct/Nov).",
+        timings: "4:00 AM – 3:00 PM & 5:00 PM – 9:00 PM (Seasonal: May to Oct/Nov; closed in winter)",
+        festivals: "May–June & September–October (Avoid peak July–August monsoon landslides)",
+        dressCode: "Heavy winter woolens, rain gear, and trekking shoes; mandatory Uttarakhand Char Dham Yatra registration.",
+        nearby: "Adi Shankaracharya Samadhi, Bhairavnath Temple, Vasuki Tal, Triyuginarayan Temple",
+        railStation: "Rishikesh / Haridwar Junction",
+        railCode: "YNRK / HW",
+        railDetails: "Yog Nagari Rishikesh (215 km from Gaurikund) and Haridwar (240 km) are the primary Himalayan railheads.",
+        airport: "Jolly Grant Airport, Dehradun",
+        airCode: "DED",
+        airDetails: "Dehradun Airport (235 km from Sonprayag/Gaurikund) is the nearest commercial airport; helicopter shuttles operate from Phata, Sirsi, and Guptkashi.",
+        roadDetails: "Drive to Sonprayag → local shuttle to Gaurikund → 16–18 km steep mountain trek (or pony/palki/helicopter) to Kedarnath.",
+        stayInfo: "GMVN cottages, tented camps, and basic pilgrim lodges near the temple; advance booking via GMVN is strongly advised.",
+        officialUrl: "https://badrinath-kedarnath.gov.in/",
+        trustStayUrl: "https://gmvnonline.com/"
+      },
+      {
+        id: "grishneshwar",
+        order: 12,
+        name: "Grishneshwar Jyotirlinga",
+        city: "Verul (Ellora), Chhatrapati Sambhajinagar",
+        state: "Maharashtra",
+        region: "West",
+        tagline: "The Twelfth Jyotirlinga Beside World-Heritage Ellora Caves",
+        shloka: "घुश्मेशं च शिवालये — Ghushmesham Cha Shivalaye",
+        significance: "Traditionally counted as the twelfth Jyotirlinga, named after Kusuma (Ghushma), an unwavering devotee whose dead son was restored to life by Lord Shiva's grace.",
+        history: "Reconstructed in red volcanic rock in the 18th century by Maharani Ahilyabai Holkar, showcasing exquisite South-Deccan style carvings, dashavatara reliefs, and a 24-pillar sabhamandapa.",
+        timings: "5:30 AM – 9:30 PM (During Shravan: 3:00 AM – 11:00 PM)",
+        festivals: "October to March; Maha Shivaratri & Shravan Month",
+        dressCode: "Men must remove upper shirts/vests before entering the inner Garbhagriha.",
+        nearby: "Ellora Caves & Kailasa Temple (1 km), Daulatabad Fort (15 km), Bibi Ka Maqbara (28 km)",
+        railStation: "Chhatrapati Sambhajinagar (Aurangabad)",
+        railCode: "AWB",
+        railDetails: "Aurangabad Railway Station (30 km) has direct trains from Mumbai, Nashik, Hyderabad, and Delhi.",
+        airport: "Aurangabad Airport (Chhatrapati Sambhajinagar)",
+        airCode: "IXU",
+        airDetails: "Aurangabad Airport (35 km / ~50 mins) offers direct flights from Mumbai, Delhi, Hyderabad, and Bengaluru.",
+        roadDetails: "Located just 1 km from Ellora Caves on the Aurangabad–Chalisgaon highway; easily combined with Trimbakeshwar & Bhimashankar.",
+        stayInfo: "Stay near Ellora/Verul for quiet heritage resorts or in Chhatrapati Sambhajinagar (30 km) for city hotels.",
+        officialUrl: "https://grishneshwar.org/",
+        trustStayUrl: "https://www.maharashtratourism.gov.in/"
+      }
+    ];
+
+    const CIRCUITS = [
+      {
+        title: "Maharashtra Jyotirlinga Trio",
+        duration: "3 to 4 Days • ~520 km Road Loop",
+        shrines: ["Trimbakeshwar (Nashik)", "Grishneshwar (Ellora)", "Bhimashankar (Pune)"],
+        summary: "Cover three western Jyotirlingas in a single circular drive starting from Mumbai, Nashik, or Pune—combining Panchavati, Ellora Caves, and the Sahyadri hills.",
+        focusId: "trimbakeshwar"
+      },
+      {
+        title: "Saurashtra Coastal Twin",
+        duration: "3 Days • ~235 km Coastal Drive",
+        shrines: ["Somnath (Veraval)", "Nageshwar (Dwarka)"],
+        summary: "Travel along Gujarat's Arabian Sea coast via Porbandar and Madhavpur Beach, pairing Somnath with Dwarkadhish, Nageshwar, and Beyt Dwarka.",
+        focusId: "somnath"
+      },
+      {
+        title: "Malwa–Narmada Twin (MP)",
+        duration: "2 to 3 Days • ~140 km via Indore",
+        shrines: ["Mahakaleshwar (Ujjain)", "Omkareshwar (Khandwa)"],
+        summary: "Fly or train into Indore/Ujjain, attend the dawn Bhasma Aarti at Mahakal, and drive south across the Vindhyas to Mandhata Island on the Narmada.",
+        focusId: "mahakaleshwar"
+      },
+      {
+        title: "Purvanchal Sacred Duo",
+        duration: "3 to 4 Days • Direct Overnight Rail",
+        shrines: ["Kashi Vishwanath (Varanasi)", "Baidyanath Dham (Deoghar)"],
+        summary: "Experience Ganga Aarti and Kashi Vishwanath Dham in Varanasi, then take a direct overnight train via Patna/Kiul to Jasidih for Baba Baidyanath.",
+        focusId: "kashi-vishwanath"
+      },
+      {
+        title: "Dakshin Bharat Jyotirlinga Arc",
+        duration: "4 to 5 Days • Hyderabad & Madurai Hubs",
+        shrines: ["Mallikarjuna (Srisailam)", "Ramanathaswamy (Rameswaram)"],
+        summary: "Combine the Nallamala hill shrine of Srisailam (via Hyderabad) with a flight or overnight rail journey to Madurai and Pamban Island's Rameswaram.",
+        focusId: "rameshwaram"
+      },
+      {
+        title: "Himalayan Kedarnath Yatra",
+        duration: "4 to 5 Days • Rishikesh / Dehradun Base",
+        shrines: ["Kedarnath (Rudraprayag)"],
+        summary: "Seasonal May–October pilgrimage via Devprayag and Rudraprayag confluences, ascending from Gaurikund to the 11,755-ft Himalayan shrine.",
+        focusId: "kedarnath"
+      }
+    ];
+
+    let activeRegion = "All";
+    let currentShrine = JYOTIRLINGAS[0];
+
+    function initDates() {
+      const today = new Date();
+      const plus14 = new Date(today);
+      plus14.setDate(today.getDate() + 14);
+      const plus16 = new Date(today);
+      plus16.setDate(today.getDate() + 16);
+
+      const fmt = (d) => d.toISOString().split("T")[0];
+      document.getElementById("travelDateInput").value = fmt(plus14);
+      document.getElementById("checkInInput").value = fmt(plus14);
+      document.getElementById("checkOutInput").value = fmt(plus16);
+    }
+
+    function renderShrines(list) {
+      const container = document.getElementById("cardsContainer");
+      const tbody = document.getElementById("referenceTableBody");
+      const countEl = document.getElementById("resultCount");
+
+      countEl.textContent = list.length === 12
+        ? "Showing all 12 sacred shrines"
+        : `Showing ${list.length} of 12 shrines`;
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full bg-white rounded-2xl border border-amber-200 p-10 text-center">
+            <p class="font-serif text-lg font-bold text-maroon-900">No matching Jyotirlinga found</p>
+            <p class="text-sm text-stone-600 mt-1">Try clearing your search or selecting "All (12)" regions.</p>
+            <button onclick="resetFilters()" class="mt-4 px-4 py-2 rounded-lg bg-saffron-600 text-white text-xs font-bold">Reset Filters</button>
+          </div>`;
+        tbody.innerHTML = "";
+        return;
+      }
+
+      container.innerHTML = list.map((s) => `
+        <article class="bg-white rounded-2xl border border-amber-200/90 shadow-xs card-hover flex flex-col justify-between overflow-hidden">
+          <div>
+            <div class="px-5 pt-5 pb-3 flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-100 text-maroon-900 text-xs font-extrabold">
+                #${s.order} • ${s.state}
+              </span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-saffron-600">${s.region} India</span>
+            </div>
+
+            <div class="px-5 pb-4">
+              <h3 class="font-serif text-xl font-bold text-maroon-900 leading-snug">${s.name}</h3>
+              <p class="text-xs font-semibold text-stone-500 mt-0.5">${s.city}</p>
+              <p class="text-xs italic text-saffron-700 mt-2 font-medium">"${s.tagline}"</p>
+              <p class="text-sm text-stone-700 mt-3 line-clamp-3 leading-relaxed">${s.significance}</p>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-3 border-t border-amber-100 bg-parchment/40 space-y-3">
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div class="bg-white px-2.5 py-2 rounded-lg border border-amber-100">
+                <span class="text-[10px] uppercase font-bold text-stone-400 block">Nearest Rail</span>
+                <span class="font-bold text-stone-800 truncate block" title="${s.railStation}">${s.railCode} • ${s.railStation.split('/')[0].trim()}</span>
+              </div>
+              <div class="bg-white px-2.5 py-2 rounded-lg border border-amber-100">
+                <span class="text-[10px] uppercase font-bold text-stone-400 block">Nearest Air</span>
+                <span class="font-bold text-stone-800 truncate block" title="${s.airport}">${s.airCode}</span>
+              </div>
+            </div>
+
+            <div class="flex gap-2 no-print">
+              <button onclick="openModal('${s.id}', 'guide')" class="flex-1 py-2.5 px-3 rounded-xl bg-maroon-900 hover:bg-maroon-800 text-amber-50 text-xs font-bold transition">
+                Full Story &amp; Darshan
+              </button>
+              <button onclick="openModal('${s.id}', 'travel')" class="py-2.5 px-3 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-xs font-bold transition" title="Rail, Air & Hotels">
+                Book Travel
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      tbody.innerHTML = list.map((s) => `
+        <tr class="hover:bg-amber-50/70 transition cursor-pointer" onclick="openModal('${s.id}', 'guide')">
+          <td class="py-3.5 px-4 font-bold text-maroon-900">${s.order}</td>
+          <td class="py-3.5 px-4">
+            <span class="font-bold text-maroon-900 block">${s.name}</span>
+            <span class="text-xs text-stone-500">${s.region} India</span>
+          </td>
+          <td class="py-3.5 px-4 text-stone-700">${s.city}, <strong>${s.state}</strong></td>
+          <td class="py-3.5 px-4 text-stone-700">${s.railStation} <span class="font-mono text-xs text-saffron-700">(${s.railCode})</span></td>
+          <td class="py-3.5 px-4 text-stone-700">${s.airport}</td>
+          <td class="py-3.5 px-4 text-xs text-stone-600">${s.festivals.split(';')[0]}</td>
+          <td class="py-3.5 px-4 text-right no-print" onclick="event.stopPropagation()">
+            <button onclick="openModal('${s.id}', 'travel')" class="px-3 py-1.5 rounded-lg bg-saffron-600 hover:bg-saffron-700 text-white text-xs font-bold">
+              Plan
             </button>
+          </td>
+        </tr>
+      `).join("");
+    }
+
+    function renderCircuits() {
+      const html = CIRCUITS.map((c) => `
+        <div class="bg-white rounded-2xl border border-amber-200 p-6 shadow-xs flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-amber-100 text-maroon-900 text-xs font-bold mb-3">${c.duration}</span>
+            <h3 class="font-serif text-lg font-bold text-maroon-900">${c.title}</h3>
+            <div class="flex flex-wrap gap-1.5 my-3">
+              ${c.shrines.map(st => `<span class="px-2.5 py-1 rounded-full bg-parchment border border-amber-200 text-xs font-semibold text-stone-800">${st}</span>`).join("")}
+            </div>
+            <p class="text-sm text-stone-600 leading-relaxed">${c.summary}</p>
+          </div>
+          <button onclick="closeCircuitsDrawer(); openModal('${c.focusId}', 'travel')" class="mt-5 w-full py-2.5 rounded-xl bg-maroon-900 hover:bg-maroon-800 text-amber-50 text-xs font-bold transition no-print">
+            Start Planning This Circuit →
+          </button>
         </div>
-
-        <!-- Featured Yatra Circuits Banner Section -->
-        <section id="circuits-section" class="mt-16 pt-12 border-t border-sandstone-200">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-                <div>
-                    <span class="text-xs font-bold uppercase tracking-widest text-saffron-700">Multi-Temple Pilgrimage Routes</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-900 mt-1">Popular Yatra Circuits</h2>
-                    <p class="text-sm text-sandstone-800/80 mt-1">Combine nearby Jyotirlingas into streamlined regional itineraries to save travel time and cost.</p>
-                </div>
-                <button onclick="toggleCircuitDrawer(true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-maroon-900 hover:bg-maroon-800 text-amber-100 text-sm font-semibold transition-colors self-start md:self-auto cursor-pointer">
-                    <i data-lucide="map" class="w-4 h-4 text-amber-400"></i>
-                    Compare All 5 Circuits
-                </button>
-            </div>
-
-            <div id="featuredCircuitsPreview" class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Top 3 Circuits rendered via JS -->
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-maroon-950 text-sandstone-200 border-t border-amber-500/20 mt-16">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-maroon-800">
-                <div>
-                    <div class="flex items-center gap-2.5 mb-3">
-                        <span class="font-serif font-bold text-2xl text-white">Dwadash Jyotirlinga</span>
-                    </div>
-                    <p class="text-sm text-sandstone-300/80 leading-relaxed">
-                        A zero-backend spiritual heritage &amp; travel planning directory dedicated to the 12 sacred Jyotirlingas of Lord Shiva across Bharat.
-                    </p>
-                </div>
-                <div>
-                    <h4 class="font-semibold text-amber-300 text-sm uppercase tracking-wider mb-3">Official Booking Portals</h4>
-                    <ul class="space-y-2 text-sm text-sandstone-300">
-                        <li><a href="https://www.irctc.co.in/nget/train-search" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition-colors">IRCTC Next Generation eTicketing</a></li>
-                        <li><a href="https://www.google.com/travel/flights" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition-colors">Google Flights India</a></li>
-                        <li><a href="https://www.google.com/travel/hotels" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition-colors">Google Hotels &amp; Dharamshalas</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-semibold text-amber-300 text-sm uppercase tracking-wider mb-3">100% Free Static Hosting</h4>
-                    <p class="text-sm text-sandstone-300/80 leading-relaxed mb-3">
-                        Built as a single self-contained HTML file with zero database or server fees. Host free forever on GitHub Pages, Netlify, or Vercel.
-                    </p>
-                    <button onclick="openHostingGuide()" class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-400 hover:text-amber-300 underline underline-offset-4 cursor-pointer">
-                        View Step-by-Step Free Deployment Guide &rarr;
-                    </button>
-                </div>
-            </div>
-            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sandstone-300/70">
-                <p>हर हर महादेव • Dwadash Jyotirlinga Yatra &amp; Travel Planner</p>
-                <p>Disclaimer: Always verify seasonal temple aarti timings &amp; weather advisories on official trust portals prior to departure.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- ===================================================================== -->
-    <!-- INTERACTIVE DETAIL & TRIP PLANNER MODAL (TEMPLE, RAIL/AIR, HOTELS)    -->
-    <!-- ===================================================================== -->
-    <div id="shrineModal" class="fixed inset-0 z-50 hidden overflow-y-auto" aria-labelledby="modal-title" role="dialog" aria-modal="true">
-        <!-- Backdrop -->
-        <div class="fixed inset-0 bg-maroon-950/75 backdrop-blur-sm transition-opacity" onclick="closeShrineModal()"></div>
-
-        <div class="flex min-h-full items-center justify-center p-2 sm:p-4 lg:p-6">
-            <div class="relative w-full max-w-4xl bg-sandstone-50 rounded-3xl shadow-2xl border border-sandstone-200 overflow-hidden my-4">
-                
-                <!-- Modal Header Banner -->
-                <div class="temple-pattern text-white px-5 py-6 sm:px-8 sm:py-7 relative">
-                    <button onclick="closeShrineModal()" class="absolute top-4 right-4 sm:top-5 sm:right-5 w-9 h-9 rounded-full bg-maroon-950/70 hover:bg-maroon-800 text-amber-200 flex items-center justify-center transition-colors cursor-pointer" aria-label="Close modal">
-                        <i data-lucide="x" class="w-5 h-5"></i>
-                    </button>
-
-                    <div class="flex flex-wrap items-center gap-2 mb-2">
-                        <span id="modalOrderBadge" class="px-2.5 py-0.5 rounded-full bg-saffron-600 text-white text-xs font-bold tracking-wide">
-                            #1 Jyotirlinga
-                        </span>
-                        <span id="modalRegionBadge" class="px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-200 text-xs font-semibold">
-                            West India • Gujarat
-                        </span>
-                    </div>
-
-                    <h3 id="modalTitle" class="font-serif text-3xl sm:text-4xl font-bold text-white pr-10">
-                        Somnath Jyotirlinga
-                    </h3>
-                    <p id="modalSubtitle" class="text-sm sm:text-base text-sandstone-200 mt-1 flex items-center gap-1.5">
-                        <i data-lucide="map-pin" class="w-4 h-4 text-amber-400 shrink-0"></i>
-                        <span>Prabhas Patan, Veraval, Gir Somnath District, Gujarat</span>
-                    </p>
-                </div>
-
-                <!-- Interactive Navigation Tabs -->
-                <div class="bg-sandstone-100 border-b border-sandstone-200 px-4 sm:px-8 flex gap-2 overflow-x-auto no-scrollbar">
-                    <button onclick="switchModalTab('guide')" id="tab-btn-guide" class="modal-tab-btn active flex items-center gap-2 py-3.5 px-3 border-b-2 border-saffron-600 text-maroon-900 font-bold text-xs sm:text-sm whitespace-nowrap cursor-pointer">
-                        <i data-lucide="flame" class="w-4 h-4 text-saffron-600"></i>
-                        Temple &amp; Darshan Guide
-                    </button>
-                    <button onclick="switchModalTab('transit')" id="tab-btn-transit" class="modal-tab-btn flex items-center gap-2 py-3.5 px-3 border-b-2 border-transparent text-sandstone-800/70 hover:text-maroon-900 font-semibold text-xs sm:text-sm whitespace-nowrap cursor-pointer">
-                        <i data-lucide="train" class="w-4 h-4 text-saffron-600"></i>
-                        Rail &amp; Air Connectivity
-                    </button>
-                    <button onclick="switchModalTab('hotels')" id="tab-btn-hotels" class="modal-tab-btn flex items-center gap-2 py-3.5 px-3 border-b-2 border-transparent text-sandstone-800/70 hover:text-maroon-900 font-semibold text-xs sm:text-sm whitespace-nowrap cursor-pointer">
-                        <i data-lucide="bed-double" class="w-4 h-4 text-saffron-600"></i>
-                        Hotel &amp; Stay Finder
-                    </button>
-                </div>
-
-                <!-- Modal Tab Content Container -->
-                <div class="p-5 sm:p-8 max-h-[72vh] overflow-y-auto">
-                    
-                    <!-- TAB 1: TEMPLE & DARSHAN GUIDE -->
-                    <div id="tab-panel-guide" class="modal-tab-panel space-y-6">
-                        <div class="bg-white p-5 rounded-2xl border border-sandstone-200">
-                            <h4 class="text-xs font-bold uppercase tracking-wider text-saffron-700 mb-2">Sacred Significance &amp; Puranic Legend</h4>
-                            <p id="modalMythology" class="text-sm sm:text-base text-sandstone-900 leading-relaxed"></p>
-                        </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="bg-white p-4 rounded-2xl border border-sandstone-200">
-                                <div class="flex items-center gap-2 text-maroon-900 font-bold text-sm mb-1.5">
-                                    <i data-lucide="clock" class="w-4 h-4 text-saffron-600"></i>
-                                    <span>Darshan &amp; Aarti Timings</span>
-                                </div>
-                                <p id="modalTimings" class="text-sm text-sandstone-800 leading-relaxed"></p>
-                            </div>
-                            <div class="bg-white p-4 rounded-2xl border border-sandstone-200">
-                                <div class="flex items-center gap-2 text-maroon-900 font-bold text-sm mb-1.5">
-                                    <i data-lucide="sun" class="w-4 h-4 text-saffron-600"></i>
-                                    <span>Best Season &amp; Major Festivals</span>
-                                </div>
-                                <p id="modalSeason" class="text-sm text-sandstone-800 leading-relaxed"></p>
-                            </div>
-                        </div>
-
-                        <div class="bg-saffron-50/80 p-5 rounded-2xl border border-saffron-200">
-                            <h4 class="font-bold text-maroon-900 text-sm flex items-center gap-2 mb-2">
-                                <i data-lucide="shield-check" class="w-4 h-4 text-saffron-700"></i>
-                                Rituals, Dress Code &amp; Yatri Guidelines
-                            </h4>
-                            <p id="modalRituals" class="text-sm text-sandstone-800 leading-relaxed"></p>
-                        </div>
-
-                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-2">
-                            <a id="modalOfficialLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-maroon-900 hover:bg-maroon-800 text-amber-100 text-sm font-semibold transition-colors">
-                                <i data-lucide="external-link" class="w-4 h-4 text-amber-400"></i>
-                                <span>Visit Official Temple Trust Portal</span>
-                            </a>
-                            <button onclick="switchModalTab('transit')" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-sm font-semibold transition-colors cursor-pointer">
-                                <span>Next: Plan Rail &amp; Flight</span>
-                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- TAB 2: RAIL & AIR CONNECTIVITY -->
-                    <div id="tab-panel-transit" class="modal-tab-panel hidden space-y-6">
-                        <!-- Origin City Input for Pre-filled Flight/Train Search -->
-                        <div class="bg-amber-50/90 border border-amber-300/70 p-4 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                            <div>
-                                <label for="originCityInput" class="block text-xs font-bold uppercase tracking-wider text-maroon-900">Your Departure City / Airport</label>
-                                <p class="text-xs text-sandstone-800/80">Personalizes flight &amp; train search links below</p>
-                            </div>
-                            <div class="flex items-center gap-2">
-                                <input type="text" id="originCityInput" value="New Delhi" onchange="updateTransitLinks()" onkeyup="updateTransitLinks()" class="px-3.5 py-2 rounded-xl bg-white border border-sandstone-300 text-sm font-medium text-sandstone-900 focus:outline-none focus:border-saffron-600 w-44 sm:w-52">
-                            </div>
-                        </div>
-
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-                            <!-- Railway Card -->
-                            <div class="bg-white p-5 rounded-2xl border border-sandstone-200 shadow-sm flex flex-col justify-between">
-                                <div>
-                                    <div class="flex items-center justify-between mb-3">
-                                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-saffron-700">
-                                            <i data-lucide="train-front" class="w-4 h-4"></i>
-                                            Nearest Railway Hub
-                                        </span>
-                                        <span id="modalRailCode" class="px-2.5 py-1 rounded-lg bg-maroon-900 text-amber-300 font-mono text-xs font-bold">
-                                            VRL
-                                        </span>
-                                    </div>
-                                    <h4 id="modalRailName" class="font-bold text-lg text-maroon-900">Veraval Junction</h4>
-                                    <p id="modalRailDist" class="text-xs font-semibold text-saffron-700 mt-0.5">7 km from Temple (~15 mins)</p>
-                                    <p id="modalRailNotes" class="text-sm text-sandstone-800 mt-3 leading-relaxed"></p>
-                                </div>
-
-                                <div class="mt-5 pt-4 border-t border-sandstone-100 space-y-2">
-                                    <a id="irctcSearchLink" href="https://www.irctc.co.in/nget/train-search" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-xs sm:text-sm font-semibold transition-colors">
-                                        <i data-lucide="ticket" class="w-4 h-4"></i>
-                                        <span>Book Train on IRCTC</span>
-                                    </a>
-                                    <a id="confirmTktLink" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-sandstone-100 hover:bg-sandstone-200 text-maroon-900 text-xs font-semibold transition-colors">
-                                        <span>Check Seat Availability (ConfirmTkt)</span>
-                                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                                    </a>
-                                </div>
-                            </div>
-
-                            <!-- Airport Card -->
-                            <div class="bg-white p-5 rounded-2xl border border-sandstone-200 shadow-sm flex flex-col justify-between">
-                                <div>
-                                    <div class="flex items-center justify-between mb-3">
-                                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-saffron-700">
-                                            <i data-lucide="plane" class="w-4 h-4"></i>
-                                            Nearest Airport Hub
-                                        </span>
-                                        <span id="modalAirCode" class="px-2.5 py-1 rounded-lg bg-maroon-900 text-amber-300 font-mono text-xs font-bold">
-                                            DIU
-                                        </span>
-                                    </div>
-                                    <h4 id="modalAirName" class="font-bold text-lg text-maroon-900">Diu Airport</h4>
-                                    <p id="modalAirDist" class="text-xs font-semibold text-saffron-700 mt-0.5">85 km from Temple (~2 hrs)</p>
-                                    <p id="modalAirNotes" class="text-sm text-sandstone-800 mt-3 leading-relaxed"></p>
-                                </div>
-
-                                <div class="mt-5 pt-4 border-t border-sandstone-100 space-y-2">
-                                    <a id="googleFlightsLink" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-maroon-900 hover:bg-maroon-800 text-amber-100 text-xs sm:text-sm font-semibold transition-colors">
-                                        <i data-lucide="plane-takeoff" class="w-4 h-4 text-amber-400"></i>
-                                        <span>Search Google Flights</span>
-                                    </a>
-                                    <a id="skyscannerLink" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-sandstone-100 hover:bg-sandstone-200 text-maroon-900 text-xs font-semibold transition-colors">
-                                        <span>Compare Fares on Skyscanner</span>
-                                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Last-Mile Road & Helicopter Transit Info -->
-                        <div class="bg-sandstone-100 p-4 rounded-2xl border border-sandstone-200">
-                            <h5 class="font-bold text-xs uppercase tracking-wider text-maroon-900 mb-1 flex items-center gap-1.5">
-                                <i data-lucide="car" class="w-4 h-4 text-saffron-700"></i>
-                                Last-Mile Road &amp; Local Transit Tips
-                            </h5>
-                            <p id="modalLastMile" class="text-sm text-sandstone-800 leading-relaxed"></p>
-                        </div>
-                    </div>
-
-                    <!-- TAB 3: HOTEL & STAY FINDER -->
-                    <div id="tab-panel-hotels" class="modal-tab-panel hidden space-y-6">
-                        <div class="bg-white p-5 rounded-2xl border border-sandstone-200 shadow-sm">
-                            <h4 class="font-serif text-xl font-bold text-maroon-900 mb-1">Customize Your Stay Dates &amp; Guests</h4>
-                            <p class="text-xs text-sandstone-800/80 mb-4">Select check-in/out dates below to generate instant pre-filled searches across major hotel portals and temple trust bhavans.</p>
-
-                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                                <div>
-                                    <label for="hotelCheckIn" class="block text-xs font-bold text-sandstone-800 mb-1">Check-in Date</label>
-                                    <input type="date" id="hotelCheckIn" onchange="updateHotelLinks()" class="w-full px-3 py-2 rounded-xl bg-sandstone-50 border border-sandstone-300 text-sm text-sandstone-900 focus:outline-none focus:border-saffron-600">
-                                </div>
-                                <div>
-                                    <label for="hotelCheckOut" class="block text-xs font-bold text-sandstone-800 mb-1">Check-out Date</label>
-                                    <input type="date" id="hotelCheckOut" onchange="updateHotelLinks()" class="w-full px-3 py-2 rounded-xl bg-sandstone-50 border border-sandstone-300 text-sm text-sandstone-900 focus:outline-none focus:border-saffron-600">
-                                </div>
-                                <div>
-                                    <label for="hotelGuests" class="block text-xs font-bold text-sandstone-800 mb-1">Guests &amp; Rooms</label>
-                                    <select id="hotelGuests" onchange="updateHotelLinks()" class="w-full px-3 py-2 rounded-xl bg-sandstone-50 border border-sandstone-300 text-sm text-sandstone-900 focus:outline-none focus:border-saffron-600">
-                                        <option value="2">2 Adults, 1 Room</option>
-                                        <option value="1">1 Adult, 1 Room</option>
-                                        <option value="4">4 Adults (Family), 2 Rooms</option>
-                                        <option value="6">6 Pilgrims (Group), 3 Rooms</option>
-                                    </select>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Booking Aggregator Action Cards -->
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <a id="googleHotelsLink" href="#" target="_blank" rel="noopener noreferrer" class="group bg-white hover:bg-saffron-50/60 p-4 rounded-2xl border border-sandstone-200 hover:border-saffron-400 transition-all flex items-center justify-between">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-xl bg-saffron-100 text-saffron-700 flex items-center justify-center font-bold">
-                                        <i data-lucide="building-2" class="w-5 h-5"></i>
-                                    </div>
-                                    <div>
-                                        <div class="font-bold text-sm text-maroon-900 group-hover:text-saffron-700">Google Hotels</div>
-                                        <div class="text-xs text-sandstone-800/75">Compare live rates &amp; map distance to temple</div>
-                                    </div>
-                                </div>
-                                <i data-lucide="external-link" class="w-4 h-4 text-sandstone-400 group-hover:text-saffron-700"></i>
-                            </a>
-
-                            <a id="mmtHotelsLink" href="#" target="_blank" rel="noopener noreferrer" class="group bg-white hover:bg-saffron-50/60 p-4 rounded-2xl border border-sandstone-200 hover:border-saffron-400 transition-all flex items-center justify-between">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-xl bg-red-100 text-red-700 flex items-center justify-center font-bold">
-                                        <i data-lucide="hotel" class="w-5 h-5"></i>
-                                    </div>
-                                    <div>
-                                        <div class="font-bold text-sm text-maroon-900 group-hover:text-saffron-700">MakeMyTrip India</div>
-                                        <div class="text-xs text-sandstone-800/75">Verified pilgrim hotels &amp; free cancellation</div>
-                                    </div>
-                                </div>
-                                <i data-lucide="external-link" class="w-4 h-4 text-sandstone-400 group-hover:text-saffron-700"></i>
-                            </a>
-
-                            <a id="agodaHotelsLink" href="#" target="_blank" rel="noopener noreferrer" class="group bg-white hover:bg-saffron-50/60 p-4 rounded-2xl border border-sandstone-200 hover:border-saffron-400 transition-all flex items-center justify-between">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold">
-                                        <i data-lucide="bed" class="w-5 h-5"></i>
-                                    </div>
-                                    <div>
-                                        <div class="font-bold text-sm text-maroon-900 group-hover:text-saffron-700">Agoda Stays</div>
-                                        <div class="text-xs text-sandstone-800/75">Budget guesthouses &amp; family suites</div>
-                                    </div>
-                                </div>
-                                <i data-lucide="external-link" class="w-4 h-4 text-sandstone-400 group-hover:text-saffron-700"></i>
-                            </a>
-
-                            <a id="trustStayLink" href="#" target="_blank" rel="noopener noreferrer" class="group bg-maroon-900 hover:bg-maroon-800 p-4 rounded-2xl border border-maroon-800 transition-all flex items-center justify-between text-white">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center font-bold">
-                                        <i data-lucide="landmark" class="w-5 h-5"></i>
-                                    </div>
-                                    <div>
-                                        <div class="font-bold text-sm text-amber-200">Temple Trust / Govt Bhavan</div>
-                                        <div id="trustStaySubtitle" class="text-xs text-sandstone-300">Official Guest Houses &amp; Yatri Niwas</div>
-                                    </div>
-                                </div>
-                                <i data-lucide="external-link" class="w-4 h-4 text-amber-300"></i>
-                            </a>
-                        </div>
-
-                        <!-- Stay Locality Tip -->
-                        <div class="bg-sandstone-100 p-4 rounded-2xl border border-sandstone-200">
-                            <h5 class="font-bold text-xs uppercase tracking-wider text-maroon-900 mb-1">Recommended Stay Zones</h5>
-                            <p id="modalStayTips" class="text-sm text-sandstone-800 leading-relaxed"></p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================================================================== -->
-    <!-- YATRA CIRCUIT PLANNER SLIDE-OVER DRAWER                               -->
-    <!-- ===================================================================== -->
-    <div id="circuitDrawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true">
-        <div class="fixed inset-0 bg-maroon-950/70 backdrop-blur-sm" onclick="toggleCircuitDrawer(false)"></div>
-        <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
-            <div class="w-screen max-w-2xl bg-sandstone-50 shadow-2xl border-l border-sandstone-200 flex flex-col h-full">
-                <!-- Drawer Header -->
-                <div class="temple-pattern text-white px-6 py-6 flex items-center justify-between">
-                    <div>
-                        <span class="text-xs font-bold uppercase tracking-widest text-amber-300">Multi-Shrine Route Planner</span>
-                        <h3 class="font-serif text-2xl sm:text-3xl font-bold mt-0.5">Dwadash Yatra Circuits</h3>
-                    </div>
-                    <button onclick="toggleCircuitDrawer(false)" class="w-9 h-9 rounded-full bg-maroon-950/70 hover:bg-maroon-800 text-amber-200 flex items-center justify-center cursor-pointer">
-                        <i data-lucide="x" class="w-5 h-5"></i>
-                    </button>
-                </div>
-
-                <!-- Drawer Body -->
-                <div id="circuitsListContainer" class="p-6 overflow-y-auto space-y-5 flex-1">
-                    <!-- Rendered dynamically via JS -->
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================================================================== -->
-    <!-- FREE HOSTING & DEPLOYMENT GUIDE MODAL                                 -->
-    <!-- ===================================================================== -->
-    <div id="hostingModal" class="fixed inset-0 z-50 hidden overflow-y-auto" role="dialog" aria-modal="true">
-        <div class="fixed inset-0 bg-maroon-950/75 backdrop-blur-sm" onclick="closeHostingGuide()"></div>
-        <div class="flex min-h-full items-center justify-center p-4">
-            <div class="relative w-full max-w-2xl bg-sandstone-50 rounded-3xl shadow-2xl border border-sandstone-200 overflow-hidden">
-                <div class="bg-maroon-900 text-white px-6 py-5 flex items-center justify-between">
-                    <div class="flex items-center gap-2.5">
-                        <i data-lucide="cloud-upload" class="w-5 h-5 text-amber-400"></i>
-                        <h3 class="font-serif text-2xl font-bold">How to Host This App 100% Free</h3>
-                    </div>
-                    <button onclick="closeHostingGuide()" class="w-8 h-8 rounded-full bg-maroon-800 hover:bg-maroon-700 text-amber-200 flex items-center justify-center cursor-pointer">
-                        <i data-lucide="x" class="w-4 h-4"></i>
-                    </button>
-                </div>
-                <div class="p-6 space-y-4 text-sm text-sandstone-800 leading-relaxed">
-                    <p>
-                        This entire application is engineered as a <strong>zero-backend, single-file static web app</strong> (<code class="bg-sandstone-200 px-1.5 py-0.5 rounded text-maroon-900 font-mono text-xs">index.html</code>). You pay <strong>₹0 / $0 forever</strong> with no database maintenance.
-                    </p>
-                    <div class="space-y-3">
-                        <div class="bg-white p-4 rounded-2xl border border-sandstone-200">
-                            <h4 class="font-bold text-maroon-900 mb-1">Option 1: Netlify Drop (Fastest — 30 Seconds, No Coding)</h4>
-                            <p class="text-xs text-sandstone-800/85">Save this file as <code class="font-mono">index.html</code> inside a folder, go to <strong>app.netlify.com/drop</strong>, and drag-and-drop your folder. You instantly get a free HTTPS live URL.</p>
-                        </div>
-                        <div class="bg-white p-4 rounded-2xl border border-sandstone-200">
-                            <h4 class="font-bold text-maroon-900 mb-1">Option 2: GitHub Pages (Free Custom Subdomain)</h4>
-                            <p class="text-xs text-sandstone-800/85">Create a free GitHub repository, upload <code class="font-mono">index.html</code>, go to <strong>Settings &rarr; Pages</strong>, select the <code class="font-mono">main</code> branch, and click Save.</p>
-                        </div>
-                        <div class="bg-white p-4 rounded-2xl border border-sandstone-200">
-                            <h4 class="font-bold text-maroon-900 mb-1">Option 3: Vercel / Cloudflare Pages</h4>
-                            <p class="text-xs text-sandstone-800/85">Connect your GitHub repository to Vercel or Cloudflare Pages for global edge CDN speed and unlimited bandwidth at zero cost.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================================================================== -->
-    <!-- APPLICATION DATA & INTERACTIVE LOGIC                                  -->
-    <!-- ===================================================================== -->
-    <script>
-        // Complete Structured Dataset for all 12 Jyotirlingas in Traditional Sequence
-        const JYOTIRLINGAS = [
-            {
-                id: 1,
-                name: "Somnath",
-                fullName: "Shree Somnath Jyotirlinga",
-                city: "Prabhas Patan, Veraval",
-                state: "Gujarat",
-                region: "West",
-                mythology: "Revered as the Adi (first) Jyotirlinga on Earth. According to the Shiva Purana, Chandra (the Moon God) performed intense penance here to regain his waning lustre after Daksha's curse, whereupon Lord Shiva manifested as a column of eternal light.",
-                timings: "6:00 AM – 10:00 PM (Aartis at 7:00 AM, 12:00 PM & 7:00 PM; Light & Sound Show at 8:00 PM)",
-                season: "October to March (Maha Shivaratri & Kartik Purnima Mela)",
-                rituals: "Traditional attire recommended; leather belts, mobile phones, cameras, and electronic gadgets are strictly prohibited inside the main temple complex (free locker facilities available outside).",
-                officialUrl: "https://somnath.org/",
-                rail: {
-                    name: "Veraval Junction",
-                    code: "VRL",
-                    distance: "7 km (~15 mins)",
-                    notes: "Direct trains from Ahmedabad, Rajkot, Mumbai, Pune, and Jabalpur. Somnath station (SMNH) is just 1.5 km away with select express connections."
-                },
-                air: {
-                    name: "Diu Airport / Keshod Airport",
-                    code: "DIU",
-                    distance: "85 km (~2 hrs) / 55 km (~1.2 hrs)",
-                    notes: "Diu (DIU) has regular flights from Mumbai & Ahmedabad. Rajkot Hirasar International Airport (HSR, 195 km) offers wider pan-India flight connectivity."
-                },
-                lastMile: "Auto-rickshaws, GSRTC buses, and private cabs operate round-the-clock between Veraval station and Somnath Temple.",
-                stayTips: "Stay near Somnath Temple Trust Guest Houses (Lilavati, Maheshwari, Sagar Darshan) or Veraval station road.",
-                hotelQuery: "Somnath Temple Veraval Gujarat",
-                flightDest: "Diu Airport DIU"
-            },
-            {
-                id: 2,
-                name: "Mallikarjuna",
-                fullName: "Sri Bhramaramba Mallikarjuna Swamy",
-                city: "Srisailam, Nandyal District",
-                state: "Andhra Pradesh",
-                region: "South",
-                mythology: "Uniquely revered as both a Jyotirlinga and one of the 18 Maha Shakti Peethas. Lord Shiva and Goddess Parvati manifested here on Shri Shaila mountain to console their son Kartikeya, embodying both Shiva (Mallikarjuna) and Shakti (Bhramaramba).",
-                timings: "4:30 AM – 10:00 PM (Suprabhatam at 4:30 AM; Sparsha Darshan & Abhishekam slots require advance online booking)",
-                season: "October to February (Maha Shivaratri Brahmotsavam)",
-                rituals: "Men must wear traditional Dhoti/Pancha & Angavastram (no trousers/shirts) for Garbhalaya Sparsha Darshan; women must wear Saree or Salwar Kameez with Dupatta.",
-                officialUrl: "https://www.srisailadevasthanam.org/",
-                rail: {
-                    name: "Markapur Road / Kurnool City",
-                    code: "MRK",
-                    distance: "85 km (~2.5 hrs) / 180 km (~4 hrs)",
-                    notes: "Markapur Road (MRK) is the closest railhead. Many pilgrims prefer Hyderabad (HYB/SC, 215 km) for better train frequency and scenic Nallamala forest drive."
-                },
-                air: {
-                    name: "Rajiv Gandhi Intl Airport, Hyderabad",
-                    code: "HYD",
-                    distance: "215 km (~4.5 hrs via NH-765)",
-                    notes: "Well connected to all Indian metros. Direct APSRTC and TSRTC express buses run every 30 minutes from Hyderabad MGBS & airport."
-                },
-                lastMile: "Ghat road through Nallamala Tiger Reserve closes to private vehicles at night (9:00 PM – 6:00 AM). Plan daytime transit.",
-                stayTips: "Book Devasthanam Choultries/Cottages online in advance or stay at APTDC Haritha Hotel Srisailam.",
-                hotelQuery: "Srisailam Temple Andhra Pradesh",
-                flightDest: "Hyderabad HYD"
-            },
-            {
-                id: 3,
-                name: "Mahakaleshwar",
-                fullName: "Shree Mahakaleshwar Jyotirlinga",
-                city: "Ujjain",
-                state: "Madhya Pradesh",
-                region: "Central",
-                mythology: "The only South-facing (Dakshinamukhi) Jyotirlinga among the twelve, symbolizing Lord Shiva's mastery over time (Kala) and death. Manifested to vanquish the demon Dushana and protect the devotees of Avantika (Ujjain).",
-                timings: "3:00 AM – 11:00 PM (World-famous Bhasma Aarti at 4:00 AM – requires prior online permit)",
-                season: "October to March (Shravan Somwar, Maha Shivaratri & Simhastha Kumbh)",
-                rituals: "For Bhasma Aarti entry, men must wear a clean unstitched Dhoti (Sola) and women must wear a Saree. Mahakal Lok corridor offers breathtaking evening illumination.",
-                officialUrl: "https://shrimahakaleshwar.com/",
-                rail: {
-                    name: "Ujjain Junction",
-                    code: "UJN",
-                    distance: "2 km (~10 mins)",
-                    notes: "Major Western Railway junction directly connected to Delhi, Mumbai, Ahmedabad, Bhopal, Varanasi, and Bengaluru."
-                },
-                air: {
-                    name: "Devi Ahilyabai Holkar Airport, Indore",
-                    code: "IDR",
-                    distance: "56 km (~1 hr via 4-lane highway)",
-                    notes: "Direct flights from all major Indian cities. Frequent taxis and chartered AC buses connect Indore Airport directly to Mahakal Lok."
-                },
-                lastMile: "E-rickshaws and battery carts operate throughout Ujjain city and around the Mahakal Lok plaza.",
-                stayTips: "Stay near Harsiddhi Marg, Mahakal Lok Gate, or Freeganj for easy early-morning Bhasma Aarti access.",
-                hotelQuery: "Mahakaleshwar Temple Ujjain",
-                flightDest: "Indore IDR"
-            },
-            {
-                id: 4,
-                name: "Omkareshwar",
-                fullName: "Shree Omkareshwar Jyotirlinga",
-                city: "Mandhata Island, Khandwa",
-                state: "Madhya Pradesh",
-                region: "Central",
-                mythology: "Situated on Mandhata island shaped naturally like the sacred 'Om' symbol at the confluence of the Narmada and Kaveri rivers. Worshipped alongside Mamleshwar (Amareshwar) on the southern bank to complete the pilgrimage.",
-                timings: "5:00 AM – 9:30 PM (Mangala Aarti at 5:30 AM; Shayan Aarti at 8:30 PM)",
-                season: "September to March (Kartik Purnima & Narmada Jayanti)",
-                rituals: "Take a holy dip at Narmada Ghat, offer Jalabhishek, and cross the river to visit Mamleshwar Temple—tradition holds the yatra is incomplete without both.",
-                officialUrl: "https://shriomkareshwar.org/",
-                rail: {
-                    name: "Omkareshwar Road / Khandwa Jn",
-                    code: "KNW",
-                    distance: "12 km / 72 km (~1.5 hrs)",
-                    notes: "Khandwa Junction (KNW) is a major North-South rail hub with superfast trains from Delhi, Mumbai, Kolkata, and Chennai."
-                },
-                air: {
-                    name: "Devi Ahilyabai Holkar Airport, Indore",
-                    code: "IDR",
-                    distance: "82 km (~2 hrs via Choral Ghat)",
-                    notes: "Indore (IDR) is the nearest commercial airport. Easily combined with Ujjain (Mahakaleshwar) in a 2-to-3 day twin circuit."
-                },
-                lastMile: "Cross the Mamleshwar Setu pedestrian bridge or take licensed Narmada motorboats directly to the temple ghat.",
-                stayTips: "MPT Narmada Resort and Gajanan Maharaj Sansthan Bhakt Niwas offer clean, serene stays near the river.",
-                hotelQuery: "Omkareshwar Temple Madhya Pradesh",
-                flightDest: "Indore IDR"
-            },
-            {
-                id: 5,
-                name: "Kedarnath",
-                fullName: "Shri Kedarnath Dham Jyotirlinga",
-                city: "Rudraprayag District (Garhwal Himalayas)",
-                state: "Uttarakhand",
-                region: "North",
-                mythology: "Perched at 3,583 meters (11,755 ft) near the Mandakini river, Kedarnath is the highest Jyotirlinga. Built by the Pandavas to seek Lord Shiva's forgiveness after the Kurukshetra war, where Shiva appeared in the form of a bull.",
-                timings: "4:00 AM – 9:00 PM (Open May to November only; closed during winter snow when deity moves to Ukhimath)",
-                season: "May–June & September–October (Avoid peak July–August monsoon landslides)",
-                rituals: "Mandatory Uttarakhand Char Dham Yatra registration required. Dress in heavy thermals, waterproof jackets, and trekking shoes; temperatures drop below freezing at night.",
-                officialUrl: "https://badrinath-kedarnath.gov.in/",
-                rail: {
-                    name: "Yog Nagari Rishikesh / Haridwar Jn",
-                    code: "YNRK",
-                    distance: "216 km to Gaurikund (~7–8 hrs road)",
-                    notes: "Rishikesh (YNRK) and Haridwar (HW) are the main rail gateways to the Garhwal Himalayas."
-                },
-                air: {
-                    name: "Jolly Grant Airport, Dehradun",
-                    code: "DED",
-                    distance: "238 km to Gaurikund + 16 km trek",
-                    notes: "Fly to Dehradun (DED). IRCTC HeliYatra helicopters operate from Phata, Sersi, and Guptkashi to Kedarnath helipad."
-                },
-                lastMile: "Drive to Sonprayag, take local shuttle jeep to Gaurikund, followed by a 16 km paved mountain trek (or pony/palki/helicopter).",
-                stayTips: "Book GMVN cottages or Kedar Base Camp tents well in advance; Guptkashi and Sitapur offer comfortable base hotels.",
-                hotelQuery: "Kedarnath Guptkashi Uttarakhand",
-                flightDest: "Dehradun DED"
-            },
-            {
-                id: 6,
-                name: "Bhimashankar",
-                fullName: "Shree Bhimashankar Jyotirlinga",
-                city: "Khed Taluka, Sahyadri Hills",
-                state: "Maharashtra",
-                region: "West",
-                mythology: "Located amidst lush Sahyadri rainforests at the source of the Bhima River. Lord Shiva manifested here in Rudra form to destroy the demon Tripurasura, and the sweat from the cosmic battle formed the Bhima river.",
-                timings: "4:30 AM – 9:30 PM (Kakad Aarti at 4:30 AM; Madhyanha Aarti at 12:00 PM)",
-                season: "October to March (Monsoon July–Sept offers misty waterfalls, though trails are slippery)",
-                rituals: "Classic Nagara-style Hemadpanthi architecture built by Nana Phadnavis. Visit nearby Gupt Bhimashankar and Hanuman Lake.",
-                officialUrl: "https://bhimashankar.in/",
-                rail: {
-                    name: "Pune Junction / Karjat Junction",
-                    code: "PUNE",
-                    distance: "110 km (~3 hrs) / 168 km",
-                    notes: "Pune Junction (PUNE) offers the best road connectivity via Rajgurunagar and Manchar."
-                },
-                air: {
-                    name: "Pune International Airport",
-                    code: "PNQ",
-                    distance: "105 km (~3 hrs)",
-                    notes: "Direct flights from all major Indian cities. Hire a private cab or board MSRTC buses from Shivajinagar, Pune."
-                },
-                lastMile: "Well-paved ghat road reaches close to the temple steps; minimal walking required compared to trekking trails.",
-                stayTips: "MTDC Bhimashankar Resort or Blue Mormon Jungle Resort offer scenic stays amidst the wildlife sanctuary.",
-                hotelQuery: "Bhimashankar Temple Pune",
-                flightDest: "Pune PNQ"
-            },
-            {
-                id: 7,
-                name: "Kashi Vishwanath",
-                fullName: "Shri Kashi Vishwanath Jyotirlinga",
-                city: "Varanasi (Kashi)",
-                state: "Uttar Pradesh",
-                region: "North",
-                mythology: "Situated on the western bank of the sacred Ganga in Kashi—the eternal city of liberation (Moksha). Lord Shiva is worshipped here as Vishwanath (Ruler of the Universe), chanting the Taraka Mantra to free departing souls.",
-                timings: "3:00 AM – 11:00 PM (Mangala Aarti 3:00 AM, Bhog Aarti 11:15 AM, Sapta Rishi Aarti 7:00 PM, Shayan Aarti 10:30 PM)",
-                season: "October to March (Dev Deepawali & Maha Shivaratri)",
-                rituals: "Enter via the grand Kashi Vishwanath Dham Corridor directly from Lalita Ghat after a holy Ganga dip. Mobile phones, bags, and pens must be deposited in free lockers.",
-                officialUrl: "https://www.shrikashivishwanath.org/",
-                rail: {
-                    name: "Varanasi Junction / Banaras",
-                    code: "BSB",
-                    distance: "4 km (~15 mins)",
-                    notes: "Varanasi Junction (BSB), Banaras (BSBS), and Pt. Deen Dayal Upadhyaya Jn (DDU, 18 km) connect Kashi to every corner of India."
-                },
-                air: {
-                    name: "Lal Bahadur Shastri Intl Airport, Varanasi",
-                    code: "VNS",
-                    distance: "25 km (~45 mins)",
-                    notes: "Frequent flights from Delhi, Mumbai, Bengaluru, Hyderabad, Kolkata, and Kathmandu."
-                },
-                lastMile: "Auto-rickshaws drop pilgrims at Godowlia Chowk or Maidagin; walk 500m through pedestrian heritage lanes to the temple gate.",
-                stayTips: "Stay near Dashashwamedh Ghat, Godowlia, or Assi Ghat for walking access to Ganga Aarti and Kashi Vishwanath Dham.",
-                hotelQuery: "Kashi Vishwanath Temple Varanasi",
-                flightDest: "Varanasi VNS"
-            },
-            {
-                id: 8,
-                name: "Trimbakeshwar",
-                fullName: "Shree Trimbakeshwar Jyotirlinga",
-                city: "Trimbak, Nashik District",
-                state: "Maharashtra",
-                region: "West",
-                mythology: "Located at the foothills of Brahmagiri Mountain—the origin of the sacred Godavari River (Dakshin Ganga). Unique for its three-faced Jyotirlinga symbolizing Brahma, Vishnu, and Maheshvara housed inside a hollow depression.",
-                timings: "5:30 AM – 9:00 PM (Maha Mrityunjaya & Rudrabhishek pujas performed in morning hours)",
-                season: "October to March (Shravan & Nashik-Trimbakeshwar Simhastha Kumbh)",
-                rituals: "Entry into the inner sanctum (Garbhagriha) requires men to wear a traditional silk/cotton Sola (Dhoti). Climb Brahmagiri hill and visit Kushavarta Kund.",
-                officialUrl: "https://www.trimbakeshwartrust.com/",
-                rail: {
-                    name: "Nashik Road Railway Station",
-                    code: "NK",
-                    distance: "36 km (~1 hr)",
-                    notes: "Major Central Railway station on the Mumbai–Bhusawal–Delhi/Howrah trunk line with frequent Vande Bharat & Express trains."
-                },
-                air: {
-                    name: "Nashik Airport (Ozar) / Mumbai CSMIA",
-                    code: "ISK",
-                    distance: "52 km (~1.2 hrs) / 185 km (~3.5 hrs)",
-                    notes: "Nashik (ISK) has flights from Delhi, Hyderabad, Indore & Ahmedabad; Mumbai (BOM) offers pan-India and international connections."
-                },
-                lastMile: "Frequent MSRTC city buses and shared/private taxis run every 15 minutes from Nashik CBS and Nashik Road station.",
-                stayTips: "Stay in Trimbak town for early morning puja or in Nashik city (28 km away) for wider hotel choices.",
-                hotelQuery: "Trimbakeshwar Temple Nashik",
-                flightDest: "Nashik ISK"
-            },
-            {
-                id: 9,
-                name: "Baidyanath",
-                fullName: "Baba Baidyanath Dham Jyotirlinga",
-                city: "Deoghar",
-                state: "Jharkhand",
-                region: "East",
-                mythology: "Also known as Vaidyanath Dham, where Ravana offered his ten heads in penance to carry Shiva's Atma-Linga to Lanka, but Lord Vishnu tricked him into placing it permanently at Deoghar. Also revered as a Shakti Peetha.",
-                timings: "4:00 AM – 9:00 PM (Sarkari Puja at 4:00 AM; Shringar Puja at 7:30 PM)",
-                season: "October to March (World-famous month-long Shravani Mela in July–August)",
-                rituals: "Devotees carry sacred Ganga water (Kanwar) from Sultanganj (105 km away) to perform Jalabhishek. Shighra Darshan passes available at the temple counter.",
-                officialUrl: "https://babadham.org/",
-                rail: {
-                    name: "Jasidih Junction / Baidyanathdham",
-                    code: "JSME",
-                    distance: "7 km (~15 mins) / 1 km",
-                    notes: "Jasidih Junction (JSME) is on the main Howrah–Patna–Delhi rail route with 100+ daily trains stopping here."
-                },
-                air: {
-                    name: "Deoghar Airport (Baba Baidyanath Airport)",
-                    code: "DGH",
-                    distance: "12 km (~25 mins)",
-                    notes: "Modern airport with direct flights from Kolkata, New Delhi, Ranchi, and Patna."
-                },
-                lastMile: "E-rickshaws and auto-rickshaws are readily available outside Jasidih station and Deoghar Airport.",
-                stayTips: "Hotels around Tower Chowk, VIP Chowk, and Shivganga Pond keep you within 5–10 minutes walking distance of the shrine.",
-                hotelQuery: "Baba Baidyanath Temple Deoghar",
-                flightDest: "Deoghar DGH"
-            },
-            {
-                id: 10,
-                name: "Nageshwar",
-                fullName: "Shree Nageshwar Jyotirlinga",
-                city: "Darukavanam, Dwarka",
-                state: "Gujarat",
-                region: "West",
-                mythology: "Enshrined in ancient Darukavanam near Dwarka, symbolizing protection from all poisons and worldly afflictions. Lord Shiva appeared here to rescue his ardent devotee Supriya from the demon Daruka.",
-                timings: "6:00 AM – 9:30 PM (Abhishekam allowed until 12:30 PM; Evening Aarti at 7:00 PM)",
-                season: "October to March (Maha Shivaratri & Janmashtami in nearby Dwarka)",
-                rituals: "Men performing Abhishekam inside the Garbhagriha must wear a traditional Dhoti (available on rent/purchase outside the temple). Features a towering 82-ft seated Shiva statue.",
-                officialUrl: "https://gujarattourism.com/",
-                rail: {
-                    name: "Dwarka Railway Station",
-                    code: "DWK",
-                    distance: "17 km (~25 mins)",
-                    notes: "Connected by direct trains from Ahmedabad, Mumbai, Delhi, Varanasi, and Rameswaram."
-                },
-                air: {
-                    name: "Jamnagar Airport / Rajkot Hirasar",
-                    code: "JGA",
-                    distance: "130 km (~2.5 hrs) / 225 km (~4 hrs)",
-                    notes: "Jamnagar (JGA) has direct flights from Mumbai, Bengaluru & Hyderabad. Easily paired with Somnath (235 km coastal drive)."
-                },
-                lastMile: "Local auto-rickshaws, taxis, and Dwarka Darshan tour buses run continuously from Dwarkadhish Temple.",
-                stayTips: "Stay in Dwarka town near Dwarkadhish Temple or Gomti Ghat and cover Nageshwar + Bet Dwarka in a half-day excursion.",
-                hotelQuery: "Dwarka Nageshwar Temple Gujarat",
-                flightDest: "Jamnagar JGA"
-            },
-            {
-                id: 11,
-                name: "Ramanathaswamy",
-                fullName: "Arulmigu Ramanathaswamy Temple",
-                city: "Rameswaram Island",
-                state: "Tamil Nadu",
-                region: "South",
-                mythology: "The southernmost Jyotirlinga on Pamban Island. Lord Rama consecrated the Ramalingam here to absolve the sin of Brahmahatya after defeating Ravana, while Hanuman brought the Vishwalingam from Kailash—both are worshipped here.",
-                timings: "4:30 AM – 1:00 PM & 3:00 PM – 8:30 PM (Spatika Linga Darshan at 5:00 AM is a must-experience)",
-                season: "October to April (Maha Shivaratri & Aadi Amavasya)",
-                rituals: "Begin with a sacred bath at Agni Theertham beach followed by bathing in the 22 holy Theerthams (wells) inside the world's longest temple corridor (1,212 pillars).",
-                officialUrl: "https://rameswaramtemple.tnhrce.in/",
-                rail: {
-                    name: "Rameswaram Railway Station",
-                    code: "RMM",
-                    distance: "1.5 km (~5 mins)",
-                    notes: "Connected to mainland India via the iconic Pamban Sea Bridge with direct trains from Chennai, Madurai, Varanasi, and Ayodhya."
-                },
-                air: {
-                    name: "Madurai International Airport",
-                    code: "IXM",
-                    distance: "175 km (~3 hrs via NH-87)",
-                    notes: "Madurai (IXM) has direct flights from Chennai, Bengaluru, Mumbai, Delhi, and Dubai. Tuticorin (TCR, 165 km) is an alternate airport."
-                },
-                lastMile: "Auto-rickshaws, cycle-rickshaws, and TNSTC local buses operate frequently around Rameswaram Island and Dhanushkodi.",
-                stayTips: "Choose hotels near East Car Street / Agni Theertham for early 5:00 AM Spatika Linga Darshan.",
-                hotelQuery: "Ramanathaswamy Temple Rameswaram",
-                flightDest: "Madurai IXM"
-            },
-            {
-                id: 12,
-                name: "Grishneshwar",
-                fullName: "Shree Grishneshwar Jyotirlinga",
-                city: "Verul (Ellora), Chhatrapati Sambhajinagar",
-                state: "Maharashtra",
-                region: "West",
-                mythology: "The twelfth Jyotirlinga in the Dwadash Stotram, located less than 1 km from the UNESCO World Heritage Ellora Caves. Manifested to reward the unwavering devotion of Kusuma, reviving her slain son.",
-                timings: "5:30 AM – 9:30 PM (Opens at 3:00 AM during Shravan Mondays; Evening Aarti at 7:30 PM)",
-                season: "October to March (Maha Shivaratri)",
-                rituals: "Men must remove shirts/vests (bare-chested) before entering the inner sanctum (Garbhagriha) to perform direct touch darshan and abhishekam.",
-                officialUrl: "https://maharashtratourism.gov.in/",
-                rail: {
-                    name: "Chhatrapati Sambhajinagar (Aurangabad)",
-                    code: "AWB",
-                    distance: "30 km (~45 mins)",
-                    notes: "Well connected to Mumbai (Jan Shatabdi / Vande Bharat), Pune, Hyderabad, and Secunderabad."
-                },
-                air: {
-                    name: "Chhatrapati Sambhajinagar Airport",
-                    code: "IXU",
-                    distance: "36 km (~55 mins)",
-                    notes: "Direct flights from Mumbai, New Delhi, Hyderabad, and Bengaluru."
-                },
-                lastMile: "City buses and tourist cabs connect Aurangabad station and Ellora Caves directly to the temple entrance.",
-                stayTips: "Stay near Ellora/Khuldabad for serene mornings or in Chhatrapati Sambhajinagar city for modern hotels.",
-                hotelQuery: "Grishneshwar Temple Ellora Aurangabad",
-                flightDest: "Aurangabad IXU"
-            }
-        ];
-
-        // Multi-Temple Yatra Circuits Dataset
-        const YATRA_CIRCUITS = [
-            {
-                id: "mh-trio",
-                title: "Maharashtra Jyotirlinga Trio",
-                duration: "4 Days / 3 Nights",
-                shrines: ["Bhimashankar (#6)", "Trimbakeshwar (#8)", "Grishneshwar (#12)"],
-                route: "Pune (PNQ) → Bhimashankar → Nashik (Trimbak) → Ellora (Grishneshwar) → Aurangabad (IXU)",
-                distance: "~480 km road loop",
-                bestFor: "Most accessible 3-Jyotirlinga weekend/extended-weekend road circuit in India.",
-                highlightIds: [6, 8, 12]
-            },
-            {
-                id: "gujarat-twin",
-                title: "Saurashtra Coastal Twin Circuit",
-                duration: "4 Days / 3 Nights",
-                shrines: ["Somnath (#1)", "Nageshwar (#10)"],
-                route: "Ahmedabad / Rajkot → Dwarka (Nageshwar) → Porbandar → Somnath (Veraval) → Diu (DIU)",
-                distance: "~240 km scenic Arabian Sea highway",
-                bestFor: "Combines the 1st and 10th Jyotirlingas with Dwarkadhish Temple along Gujarat's coast.",
-                highlightIds: [1, 10]
-            },
-            {
-                id: "mp-twin",
-                title: "Malwa-Narmada Twin Circuit",
-                duration: "3 Days / 2 Nights",
-                shrines: ["Mahakaleshwar (#3)", "Omkareshwar (#4)"],
-                route: "Indore (IDR) → Ujjain (Mahakaleshwar) → Omkareshwar (Mandhata Island) → Indore",
-                distance: "~140 km between shrines",
-                bestFor: "Shortest twin-Jyotirlinga circuit; ideal for experiencing Bhasma Aarti & Narmada Parikrama.",
-                highlightIds: [3, 4]
-            },
-            {
-                id: "kashi-baidyanath",
-                title: "Purvanchal Sacred Heritage Circuit",
-                duration: "4 Days / 3 Nights",
-                shrines: ["Kashi Vishwanath (#7)", "Baidyanath (#9)"],
-                route: "Varanasi (BSB/VNS) → Gaya / Bodh Gaya → Deoghar (JSME/DGH)",
-                distance: "~460 km (Direct trains via DDU–Jasidih main line)",
-                bestFor: "Seamless overnight train connectivity between Ganga Aarti in Kashi and Baba Dham.",
-                highlightIds: [7, 9]
-            },
-            {
-                id: "dakshin-circuit",
-                title: "Dakshin Bharat Divya Circuit",
-                duration: "5 Days / 4 Nights",
-                shrines: ["Mallikarjuna (#2)", "Ramanathaswamy (#11)"],
-                route: "Hyderabad (HYD) → Srisailam → Flight HYD to Madurai (IXM) → Rameswaram",
-                distance: "Road + 1.5 hr flight connection",
-                bestFor: "Covers both Southern Jyotirlingas from the Nallamala hills to the Bay of Bengal.",
-                highlightIds: [2, 11]
-            }
-        ];
-
-        // Application State
-        let state = {
-            selectedRegion: "All",
-            searchQuery: "",
-            activeShrine: null,
-            activeTab: "guide"
-        };
-
-        // Initialize Default Dates (Tomorrow & +2 Days) for Hotel Search
-        function initDefaultDates() {
-            const today = new Date();
-            const checkIn = new Date(today);
-            checkIn.setDate(today.getDate() + 7);
-            const checkOut = new Date(today);
-            checkOut.setDate(today.getDate() + 9);
-
-            const formatDate = (d) => d.toISOString().split('T')[0];
-            document.getElementById('hotelCheckIn').value = formatDate(checkIn);
-            document.getElementById('hotelCheckOut').value = formatDate(checkOut);
-        }
-
-        // Render Jyotirlinga Cards Grid
-        function renderGrid() {
-            const grid = document.getElementById('jyotirlingaGrid');
-            const emptyState = document.getElementById('emptyState');
-            const resultsCount = document.getElementById('resultsCount');
-
-            const query = state.searchQuery.trim().toLowerCase();
-
-            const filtered = JYOTIRLINGAS.filter(item => {
-                const matchesRegion = state.selectedRegion === "All" || item.region === state.selectedRegion;
-                if (!matchesRegion) return false;
-                if (!query) return true;
-
-                const searchableText = [
-                    item.name,
-                    item.fullName,
-                    item.city,
-                    item.state,
-                    item.region,
-                    item.rail.name,
-                    item.rail.code,
-                    item.air.name,
-                    item.air.code,
-                    `#${item.id}`
-                ].join(' ').toLowerCase();
-
-                return searchableText.includes(query);
-            });
-
-            resultsCount.textContent = `Showing ${filtered.length} of ${JYOTIRLINGAS.length} Shrines`;
-
-            if (filtered.length === 0) {
-                grid.innerHTML = '';
-                emptyState.classList.remove('hidden');
-                lucide.createIcons();
-                return;
-            }
-
-            emptyState.classList.add('hidden');
-
-            grid.innerHTML = filtered.map(shrine => `
-                <article class="group bg-white rounded-3xl border border-sandstone-200 hover:border-saffron-400 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between overflow-hidden">
-                    <div>
-                        <!-- Card Top Header Strip -->
-                        <div class="bg-gradient-to-r from-maroon-900 via-maroon-800 to-maroon-900 px-5 py-4 text-white relative">
-                            <div class="flex items-center justify-between gap-2 mb-1.5">
-                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-saffron-600 text-white text-xs font-bold shadow-sm">
-                                    <span>#${shrine.id}</span>
-                                    <span class="opacity-75">•</span>
-                                    <span>${shrine.region}</span>
-                                </span>
-                                <span class="text-xs font-semibold text-amber-300 tracking-wide">${shrine.state}</span>
-                            </div>
-                            <h3 class="font-serif text-2xl font-bold text-white group-hover:text-amber-200 transition-colors">
-                                ${shrine.name}
-                            </h3>
-                            <p class="text-xs text-sandstone-200 flex items-center gap-1 mt-0.5">
-                                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
-                                <span class="truncate">${shrine.city}</span>
-                            </p>
-                        </div>
-
-                        <!-- Card Body Content -->
-                        <div class="p-5 space-y-4">
-                            <p class="text-sm text-sandstone-800/90 leading-relaxed line-clamp-3">
-                                ${shrine.mythology}
-                            </p>
-
-                            <!-- Darshan & Season Quick Metadata -->
-                            <div class="space-y-2 pt-2 border-t border-sandstone-100 text-xs">
-                                <div class="flex items-start gap-2">
-                                    <i data-lucide="clock" class="w-4 h-4 text-saffron-600 shrink-0 mt-0.5"></i>
-                                    <div>
-                                        <span class="font-bold text-maroon-900">Darshan: </span>
-                                        <span class="text-sandstone-800">${shrine.timings.split('(')[0].trim()}</span>
-                                    </div>
-                                </div>
-                                <div class="flex items-start gap-2">
-                                    <i data-lucide="calendar" class="w-4 h-4 text-saffron-600 shrink-0 mt-0.5"></i>
-                                    <div>
-                                        <span class="font-bold text-maroon-900">Best Season: </span>
-                                        <span class="text-sandstone-800">${shrine.season.split('(')[0].trim()}</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Rail & Air Connectivity Pills -->
-                            <div class="grid grid-cols-2 gap-2 pt-1">
-                                <div class="bg-sandstone-50 border border-sandstone-200/80 rounded-xl p-2.5">
-                                    <div class="flex items-center justify-between text-[11px] font-bold text-saffron-700 mb-0.5">
-                                        <span class="flex items-center gap-1"><i data-lucide="train" class="w-3 h-3"></i> RAIL</span>
-                                        <span class="font-mono bg-maroon-900 text-amber-300 px-1.5 py-0.2 rounded text-[10px]">${shrine.rail.code}</span>
-                                    </div>
-                                    <div class="text-xs font-semibold text-maroon-900 truncate" title="${shrine.rail.name}">${shrine.rail.name}</div>
-                                    <div class="text-[11px] text-sandstone-800/75 truncate">${shrine.rail.distance.split('(')[0].trim()}</div>
-                                </div>
-
-                                <div class="bg-sandstone-50 border border-sandstone-200/80 rounded-xl p-2.5">
-                                    <div class="flex items-center justify-between text-[11px] font-bold text-saffron-700 mb-0.5">
-                                        <span class="flex items-center gap-1"><i data-lucide="plane" class="w-3 h-3"></i> AIR</span>
-                                        <span class="font-mono bg-maroon-900 text-amber-300 px-1.5 py-0.2 rounded text-[10px]">${shrine.air.code}</span>
-                                    </div>
-                                    <div class="text-xs font-semibold text-maroon-900 truncate" title="${shrine.air.name}">${shrine.air.name.split('/')[0].trim()}</div>
-                                    <div class="text-[11px] text-sandstone-800/75 truncate">${shrine.air.distance.split('(')[0].trim()}</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card Footer CTA -->
-                    <div class="px-5 pb-5 pt-1 flex items-center gap-2">
-                        <button onclick="openShrineModal(${shrine.id}, 'guide')" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-saffron-600 to-maroon-800 hover:from-saffron-700 hover:to-maroon-900 text-white text-xs sm:text-sm font-semibold shadow-sm transition-all cursor-pointer">
-                            <span>Explore &amp; Book Travel</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </button>
-                        <button onclick="openShrineModal(${shrine.id}, 'hotels')" class="p-2.5 rounded-xl bg-sandstone-100 hover:bg-sandstone-200 text-maroon-900 transition-colors cursor-pointer" title="Find Hotels near ${shrine.name}">
-                            <i data-lucide="bed-double" class="w-4 h-4"></i>
-                        </button>
-                    </div>
-                </article>
-            `).join('');
-
-            lucide.createIcons();
-        }
-
-        // Render Featured Circuits & Drawer Content
-        function renderCircuits() {
-            const previewContainer = document.getElementById('featuredCircuitsPreview');
-            const drawerContainer = document.getElementById('circuitsListContainer');
-
-            const buildCircuitCard = (circuit, isCompact = false) => `
-                <div class="bg-white rounded-2xl border border-sandstone-200 p-5 shadow-sm hover:border-saffron-400 transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-2">
-                            <span class="px-2.5 py-1 rounded-lg bg-saffron-100 text-saffron-800 text-xs font-bold">
-                                ${circuit.duration}
-                            </span>
-                            <span class="text-xs font-semibold text-sandstone-800/70">${circuit.shrines.length} Jyotirlingas</span>
-                        </div>
-                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-maroon-900">${circuit.title}</h3>
-                        <div class="flex flex-wrap gap-1.5 mt-2.5">
-                            ${circuit.shrines.map(s => `<span class="px-2.5 py-0.5 rounded-full bg-maroon-900 text-amber-200 text-xs font-medium">${s}</span>`).join('')}
-                        </div>
-                        <div class="mt-3 p-3 rounded-xl bg-sandstone-50 border border-sandstone-200/70 text-xs text-sandstone-800">
-                            <div class="font-bold text-maroon-900 mb-0.5">Recommended Route Flow:</div>
-                            <div>${circuit.route}</div>
-                        </div>
-                        ${!isCompact ? `<p class="text-xs text-sandstone-800/85 mt-3 leading-relaxed">${circuit.bestFor}</p>` : ''}
-                    </div>
-                    <div class="mt-4 pt-3 border-t border-sandstone-100 flex items-center justify-between">
-                        <span class="text-[11px] font-semibold text-saffron-700">${circuit.distance}</span>
-                        <button onclick="openShrineModal(${circuit.highlightIds[0]}, 'transit'); toggleCircuitDrawer(false);" class="text-xs font-bold text-maroon-900 hover:text-saffron-700 inline-flex items-center gap-1 cursor-pointer">
-                            <span>Plan Start Hub</span>
-                            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-                        </button>
-                    </div>
-                </div>
-            `;
-
-            previewContainer.innerHTML = YATRA_CIRCUITS.slice(0, 3).map(c => buildCircuitCard(c, true)).join('');
-            drawerContainer.innerHTML = YATRA_CIRCUITS.map(c => buildCircuitCard(c, false)).join('');
-            lucide.createIcons();
-        }
-
-        // Modal Control Functions
-        function openShrineModal(shrineId, initialTab = 'guide') {
-            const shrine = JYOTIRLINGAS.find(s => s.id === shrineId);
-            if (!shrine) return;
-
-            state.activeShrine = shrine;
-
-            // Populate Header
-            document.getElementById('modalOrderBadge').textContent = `#${shrine.id} of 12 Jyotirlingas`;
-            document.getElementById('modalRegionBadge').textContent = `${shrine.region} India • ${shrine.state}`;
-            document.getElementById('modalTitle').textContent = shrine.fullName;
-            document.getElementById('modalSubtitle').querySelector('span').textContent = `${shrine.city}, ${shrine.state}`;
-
-            // Populate Guide Tab
-            document.getElementById('modalMythology').textContent = shrine.mythology;
-            document.getElementById('modalTimings').textContent = shrine.timings;
-            document.getElementById('modalSeason').textContent = shrine.season;
-            document.getElementById('modalRituals').textContent = shrine.rituals;
-            document.getElementById('modalOfficialLink').href = shrine.officialUrl;
-
-            // Populate Transit Tab
-            document.getElementById('modalRailCode').textContent = shrine.rail.code;
-            document.getElementById('modalRailName').textContent = shrine.rail.name;
-            document.getElementById('modalRailDist').textContent = `${shrine.rail.distance} from Temple`;
-            document.getElementById('modalRailNotes').textContent = shrine.rail.notes;
-
-            document.getElementById('modalAirCode').textContent = shrine.air.code;
-            document.getElementById('modalAirName').textContent = shrine.air.name;
-            document.getElementById('modalAirDist').textContent = `${shrine.air.distance} from Temple`;
-            document.getElementById('modalAirNotes').textContent = shrine.air.notes;
-
-            document.getElementById('modalLastMile').textContent = shrine.lastMile;
-
-            // Populate Hotels Tab
-            document.getElementById('modalStayTips').textContent = shrine.stayTips;
-            document.getElementById('trustStayLink').href = shrine.officialUrl;
-            document.getElementById('trustStaySubtitle').textContent = `${shrine.name} Trust & Tourism Portal`;
-
-            // Refresh Dynamic Deep Links
-            updateTransitLinks();
-            updateHotelLinks();
-
-            // Show Modal & Switch Tab
-            document.getElementById('shrineModal').classList.remove('hidden');
-            document.body.classList.add('overflow-hidden');
-            switchModalTab(initialTab);
-            lucide.createIcons();
-        }
-
-        function closeShrineModal() {
-            document.getElementById('shrineModal').classList.add('hidden');
-            document.body.classList.remove('overflow-hidden');
-        }
-
-        function switchModalTab(tabName) {
-            state.activeTab = tabName;
-
-            // Update Tab Buttons
-            document.querySelectorAll('.modal-tab-btn').forEach(btn => {
-                btn.classList.remove('active', 'border-saffron-600', 'text-maroon-900', 'font-bold');
-                btn.classList.add('border-transparent', 'text-sandstone-800/70', 'font-semibold');
-            });
-
-            const activeBtn = document.getElementById(`tab-btn-${tabName}`);
-            if (activeBtn) {
-                activeBtn.classList.add('active', 'border-saffron-600', 'text-maroon-900', 'font-bold');
-                activeBtn.classList.remove('border-transparent', 'text-sandstone-800/70', 'font-semibold');
-            }
-
-            // Update Tab Panels
-            document.querySelectorAll('.modal-tab-panel').forEach(panel => {
-                panel.classList.add('hidden');
-            });
-            const activePanel = document.getElementById(`tab-panel-${tabName}`);
-            if (activePanel) {
-                activePanel.classList.remove('hidden');
-            }
-        }
-
-        // Dynamic Pre-filled Rail & Flight Deep-Links
-        function updateTransitLinks() {
-            const shrine = state.activeShrine;
-            if (!shrine) return;
-
-            const origin = encodeURIComponent(document.getElementById('originCityInput').value.trim() || 'New Delhi');
-            const destAir = encodeURIComponent(shrine.flightDest);
-            const railCode = encodeURIComponent(shrine.rail.code);
-
-            // Google Flights pre-filled query
-            document.getElementById('googleFlightsLink').href = `https://www.google.com/travel/flights?q=Flights+to+${destAir}+from+${origin}`;
-
-            // Skyscanner pre-filled search
-            document.getElementById('skyscannerLink').href = `https://www.skyscanner.co.in/transport/flights-from/${origin}/?q=${destAir}`;
-
-            // ConfirmTkt train search to destination station code
-            document.getElementById('confirmTktLink').href = `https://www.confirmtkt.com/trains/to-${railCode}`;
-        }
-
-        // Dynamic Pre-filled Hotel & Stay Deep-Links
-        function updateHotelLinks() {
-            const shrine = state.activeShrine;
-            if (!shrine) return;
-
-            const checkIn = document.getElementById('hotelCheckIn').value;
-            const checkOut = document.getElementById('hotelCheckOut').value;
-            const guests = document.getElementById('hotelGuests').value;
-            const query = encodeURIComponent(shrine.hotelQuery);
-
-            // Google Hotels pre-filled query
-            document.getElementById('googleHotelsLink').href = `https://www.google.com/travel/hotels?q=${query}&checkin=${checkIn}&checkout=${checkOut}`;
-
-            // MakeMyTrip Hotel search
-            document.getElementById('mmtHotelsLink').href = `https://www.makemytrip.com/hotels/hotel-listing/?checkin=${checkIn.replace(/-/g, '')}&checkout=${checkOut.replace(/-/g, '')}&locusId=CT&locusType=city&city=${query}&country=IN&searchText=${query}&roomStayQualifier=${guests}e0e`;
-
-            // Agoda Hotel search
-            document.getElementById('agodaHotelsLink').href = `https://www.agoda.com/search?textToSearch=${query}&checkIn=${checkIn}&checkOut=${checkOut}&adults=${guests}&rooms=1`;
-        }
-
-        // Circuit Drawer & Hosting Modal Controls
-        function toggleCircuitDrawer(open) {
-            const drawer = document.getElementById('circuitDrawer');
-            if (open) {
-                drawer.classList.remove('hidden');
-                document.body.classList.add('overflow-hidden');
-            } else {
-                drawer.classList.add('hidden');
-                document.body.classList.remove('overflow-hidden');
-            }
-        }
-
-        function openHostingGuide() {
-            document.getElementById('hostingModal').classList.remove('hidden');
-            document.body.classList.add('overflow-hidden');
-        }
-
-        function closeHostingGuide() {
-            document.getElementById('hostingModal').classList.add('hidden');
-            document.body.classList.remove('overflow-hidden');
-        }
-
-        // Filter & Search Event Listeners
-        function setupFilters() {
-            const searchInput = document.getElementById('searchInput');
-            const clearBtn = document.getElementById('clearSearchBtn');
-
-            searchInput.addEventListener('input', (e) => {
-                state.searchQuery = e.target.value;
-                if (state.searchQuery.length > 0) {
-                    clearBtn.classList.remove('hidden');
-                } else {
-                    clearBtn.classList.add('hidden');
-                }
-                renderGrid();
-            });
-
-            document.querySelectorAll('.region-pill').forEach(pill => {
-                pill.addEventListener('click', () => {
-                    document.querySelectorAll('.region-pill').forEach(p => {
-                        p.classList.remove('active', 'bg-maroon-900', 'text-amber-100', 'shadow-sm');
-                        p.classList.add('bg-sandstone-100', 'text-sandstone-800');
-                    });
-                    pill.classList.add('active', 'bg-maroon-900', 'text-amber-100', 'shadow-sm');
-                    pill.classList.remove('bg-sandstone-100', 'text-sandstone-800');
-
-                    state.selectedRegion = pill.getAttribute('data-region');
-                    renderGrid();
-                });
-            });
-
-            // Close modals on Escape key
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') {
-                    closeShrineModal();
-                    toggleCircuitDrawer(false);
-                    closeHostingGuide();
-                }
-            });
-        }
-
-        function clearSearch() {
-            const searchInput = document.getElementById('searchInput');
-            searchInput.value = '';
-            state.searchQuery = '';
-            document.getElementById('clearSearchBtn').classList.add('hidden');
-            renderGrid();
-        }
-
-        function resetAllFilters() {
-            clearSearch();
-            const allPill = document.querySelector('.region-pill[data-region="All"]');
-            if (allPill) allPill.click();
-        }
-
-        // Bootstrap App on Window Load
-        window.addEventListener('DOMContentLoaded', () => {
-            initDefaultDates();
-            setupFilters();
-            renderGrid();
-            renderCircuits();
-            lucide.createIcons();
-        });
-    </script>
+      `).join("");
+
+      document.getElementById("circuitsGrid").innerHTML = html;
+      document.getElementById("drawerCircuitsList").innerHTML = html;
+    }
+
+    function setRegion(region) {
+      activeRegion = region;
+      document.querySelectorAll(".region-btn").forEach((btn) => {
+        const isMatch = btn.dataset.region === region;
+        btn.classList.toggle("bg-maroon-900", isMatch);
+        btn.classList.toggle("text-white", isMatch);
+        btn.classList.toggle("bg-stone-100", !isMatch);
+        btn.classList.toggle("text-stone-700", !isMatch);
+      });
+      filterShrines();
+    }
+
+    function filterShrines() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const filtered = JYOTIRLINGAS.filter((s) => {
+        const matchesRegion = activeRegion === "All" || s.region === activeRegion;
+        const hay = `${s.name} ${s.city} ${s.state} ${s.region} ${s.railStation} ${s.railCode} ${s.airport} ${s.airCode} ${s.significance}`.toLowerCase();
+        return matchesRegion && hay.includes(q);
+      });
+      renderShrines(filtered);
+    }
+
+    function resetFilters() {
+      document.getElementById("searchInput").value = "";
+      setRegion("All");
+    }
+
+    function openModal(shrineId, initialTab = "guide") {
+      const shrine = JYOTIRLINGAS.find((s) => s.id === shrineId);
+      if (!shrine) return;
+      currentShrine = shrine;
+
+      document.getElementById("modalOrderBadge").textContent = `Jyotirlinga #${shrine.order}`;
+      document.getElementById("modalRegionBadge").textContent = `${shrine.region} India`;
+      document.getElementById("modalTitle").textContent = shrine.name;
+      document.getElementById("modalSubtitle").textContent = `${shrine.city}, ${shrine.state}`;
+
+      document.getElementById("modalShloka").textContent = shrine.shloka;
+      document.getElementById("modalSignificance").textContent = shrine.significance;
+      document.getElementById("modalHistory").textContent = shrine.history;
+      document.getElementById("modalTimings").textContent = shrine.timings;
+      document.getElementById("modalFestivals").textContent = shrine.festivals;
+      document.getElementById("modalDressCode").textContent = shrine.dressCode;
+      document.getElementById("modalNearby").textContent = shrine.nearby;
+      document.getElementById("modalOfficialLink").href = shrine.officialUrl;
+
+      document.getElementById("modalRailCode").textContent = shrine.railCode;
+      document.getElementById("modalRailStation").textContent = `${shrine.railStation} (${shrine.railCode})`;
+      document.getElementById("modalRailDetails").textContent = shrine.railDetails;
+
+      document.getElementById("modalAirCode").textContent = shrine.airCode;
+      document.getElementById("modalAirport").textContent = shrine.airport;
+      document.getElementById("modalAirDetails").textContent = shrine.airDetails;
+      document.getElementById("modalRoadDetails").textContent = shrine.roadDetails;
+
+      document.getElementById("modalStayInfo").textContent = shrine.stayInfo;
+      document.getElementById("btnTrustStay").href = shrine.trustStayUrl;
+
+      updateBookingLinks();
+      switchModalTab(initialTab);
+
+      const modal = document.getElementById("shrineModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+      const modal = document.getElementById("shrineModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+    }
+
+    function switchModalTab(tabName) {
+      ["guide", "travel", "hotels"].forEach((t) => {
+        const btn = document.getElementById(`tab-${t}`);
+        const panel = document.getElementById(`panel-${t}`);
+        const active = t === tabName;
+
+        btn.classList.toggle("border-saffron-600", active);
+        btn.classList.toggle("text-maroon-900", active);
+        btn.classList.toggle("border-transparent", !active);
+        btn.classList.toggle("text-stone-600", !active);
+
+        panel.classList.toggle("hidden", !active);
+      });
+    }
+
+    function updateBookingLinks() {
+      if (!currentShrine) return;
+      const origin = encodeURIComponent(document.getElementById("originCityInput").value.trim() || "Mumbai");
+      const travelDate = document.getElementById("travelDateInput").value;
+      const checkIn = document.getElementById("checkInInput").value;
+      const checkOut = document.getElementById("checkOutInput").value;
+      const guests = document.getElementById("guestsSelect").value;
+
+      const destCity = encodeURIComponent(currentShrine.city.split(",")[0].trim());
+      const railDest = encodeURIComponent(currentShrine.railStation.split("/")[0].trim());
+      const airDest = encodeURIComponent(currentShrine.airport.split("/")[0].trim());
+
+      document.getElementById("btnConfirmTkt").href =
+        `https://www.google.com/search?q=trains+from+${origin}+to+${railDest}+on+${travelDate}`;
+
+      document.getElementById("btnGoogleFlights").href =
+        `https://www.google.com/travel/flights?q=Flights%20from%20${origin}%20to%20${airDest}%20on%20${travelDate}`;
+
+      document.getElementById("btnSkyscanner").href =
+        `https://www.skyscanner.co.in/transport/flights-from/${origin.toLowerCase()}/?oym=${travelDate.slice(0, 7).replace("-", "")}`;
+
+      document.getElementById("btnGoogleHotels").href =
+        `https://www.google.com/travel/hotels/${destCity}?q=hotels+near+${encodeURIComponent(currentShrine.name)}&checkin=${checkIn}&checkout=${checkOut}&adults=${guests}`;
+
+      document.getElementById("btnMakeMyTrip").href =
+        `https://www.google.com/search?q=site:makemytrip.com+hotels+in+${destCity}`;
+
+      document.getElementById("btnBookingCom").href =
+        `https://www.booking.com/searchresults.html?ss=${destCity}&checkin=${checkIn}&checkout=${checkOut}&group_adults=${guests}`;
+    }
+
+    function openCircuitsDrawer() {
+      const drawer = document.getElementById("circuitsDrawer");
+      drawer.classList.remove("hidden");
+      drawer.classList.add("flex");
+    }
+
+    function closeCircuitsDrawer() {
+      const drawer = document.getElementById("circuitsDrawer");
+      drawer.classList.add("hidden");
+      drawer.classList.remove("flex");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeModal();
+        closeCircuitsDrawer();
+      }
+    });
+
+    initDates();
+    renderShrines(JYOTIRLINGAS);
+    renderCircuits();
+  </script>
 </body>
 </html>

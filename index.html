@@ -47,8 +47,11 @@
       background-color: #3D0F0D;
       background-image:
         radial-gradient(circle at 20% 20%, rgba(234, 88, 12, 0.25), transparent 45%),
-        radial-gradient(circle at 80% 30%, rgba(217, 119, 6, 0.22), transparent 50%),
+        radial-gradient(circle at 80% 30%, rgba(217, 119, 6, 0.28), transparent 50%),
         linear-gradient(135deg, #3D0F0D 0%, #5C1916 55%, #2B0908 100%);
+    }
+    .shiv-halo {
+      box-shadow: 0 0 45px rgba(251, 191, 36, 0.28), 0 18px 36px rgba(0, 0, 0, 0.45);
     }
     .card-hover {
       transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
@@ -58,7 +61,6 @@
       box-shadow: 0 16px 32px -10px rgba(61, 15, 13, 0.16);
       border-color: #D97706;
     }
-    /* Custom scrollbar */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #F6EDE0; }
     ::-webkit-scrollbar-thumb { background: #C2410C; border-radius: 4px; }
@@ -105,45 +107,70 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero-pattern text-amber-50 py-14 sm:py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+  <!-- Hero Section with Lord Shiva Portrait -->
+  <section class="hero-pattern text-amber-50 py-12 sm:py-16 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
     <div class="max-w-7xl mx-auto relative z-10">
-      <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-200 text-xs font-semibold tracking-wider uppercase mb-5">
-          <span>सौराष्ट्रे सोमनाथं च श्रीशैले मल्लिकार्जुनम्</span>
-        </div>
-        <h1 class="font-serif text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-4">
-          Complete Guide to the 12 Sacred Jyotirlingas of Lord Shiva
-        </h1>
-        <p class="text-amber-100/90 text-base sm:text-lg leading-relaxed mb-8">
-          Explore Puranic history, spiritual significance, darshan &amp; aarti timings, regional circuits, and instant rail, flight, and hotel search links for every Jyotirlinga across India.
-        </p>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-        <!-- Search & Filter Bar -->
-        <div class="bg-white/95 backdrop-blur rounded-2xl p-3 sm:p-4 shadow-xl text-stone-800 no-print">
-          <div class="flex flex-col md:flex-row gap-3">
-            <div class="relative flex-1">
-              <svg class="w-5 h-5 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
-              </svg>
-              <input
-                id="searchInput"
-                type="text"
-                placeholder="Search temple, city, state, railway station (e.g., VRL, BSB), or airport..."
-                class="w-full pl-11 pr-4 py-2.5 rounded-xl border border-stone-200 focus:border-saffron-500 focus:ring-2 focus:ring-saffron-500/20 outline-none text-sm"
-                oninput="filterShrines()"
-              />
-            </div>
-            <div class="flex flex-wrap gap-1.5" id="regionFilters">
-              <button data-region="All" onclick="setRegion('All')" class="region-btn active px-3.5 py-2 rounded-xl text-xs font-bold bg-maroon-900 text-white transition">All (12)</button>
-              <button data-region="West" onclick="setRegion('West')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">West (5)</button>
-              <button data-region="Central" onclick="setRegion('Central')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">Central (2)</button>
-              <button data-region="North" onclick="setRegion('North')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">North (2)</button>
-              <button data-region="East" onclick="setRegion('East')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">East (1)</button>
-              <button data-region="South" onclick="setRegion('South')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">South (2)</button>
+        <!-- Left Column: Title, Intro & Search -->
+        <div class="lg:col-span-8">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-200 text-xs font-semibold tracking-wider uppercase mb-5">
+            <span>सौराष्ट्रे सोमनाथं च श्रीशैले मल्लिकार्जुनम्</span>
+          </div>
+          <h1 class="font-serif text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-4">
+            Complete Guide to the 12 Sacred Jyotirlingas of Lord Shiva
+          </h1>
+          <p class="text-amber-100/90 text-base sm:text-lg leading-relaxed mb-8">
+            Explore Puranic history, spiritual significance, darshan &amp; aarti timings, regional circuits, and instant rail, flight, and hotel search links for every Jyotirlinga across India.
+          </p>
+
+          <!-- Search & Filter Bar -->
+          <div class="bg-white/95 backdrop-blur rounded-2xl p-3 sm:p-4 shadow-xl text-stone-800 no-print">
+            <div class="flex flex-col md:flex-row gap-3">
+              <div class="relative flex-1">
+                <svg class="w-5 h-5 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+                </svg>
+                <input
+                  id="searchInput"
+                  type="text"
+                  placeholder="Search temple, city, state, railway station (e.g., VRL, BSB), or airport..."
+                  class="w-full pl-11 pr-4 py-2.5 rounded-xl border border-stone-200 focus:border-saffron-500 focus:ring-2 focus:ring-saffron-500/20 outline-none text-sm"
+                  oninput="filterShrines()"
+                />
+              </div>
+              <div class="flex flex-wrap gap-1.5" id="regionFilters">
+                <button data-region="All" onclick="setRegion('All')" class="region-btn active px-3.5 py-2 rounded-xl text-xs font-bold bg-maroon-900 text-white transition">All (12)</button>
+                <button data-region="West" onclick="setRegion('West')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">West (5)</button>
+                <button data-region="Central" onclick="setRegion('Central')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">Central (2)</button>
+                <button data-region="North" onclick="setRegion('North')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">North (2)</button>
+                <button data-region="East" onclick="setRegion('East')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">East (1)</button>
+                <button data-region="South" onclick="setRegion('South')" class="region-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-stone-100 text-stone-700 hover:bg-amber-100 transition">South (2)</button>
+              </div>
             </div>
           </div>
         </div>
+
+        <!-- Right Column: Shiv Ji Portrait Card -->
+        <div class="lg:col-span-4 flex justify-center">
+          <div class="w-full max-w-xs sm:max-w-sm rounded-2xl bg-gradient-to-b from-amber-500/20 to-maroon-900/90 border border-amber-400/40 p-3 shiv-halo text-center">
+            <div class="relative rounded-xl overflow-hidden aspect-[4/5] bg-maroon-900 border border-amber-300/30 flex items-center justify-center">
+              <!-- Upload shivji.jpg to your GitHub repo root alongside index.html -->
+              <img
+                id="shivHeroImg"
+                src="shivji.jpg"
+                alt="Lord Shiva — Adi Yogi & Mahadev"
+                class="w-full h-full object-cover object-top"
+                onerror="handleShivImageFallback(this)"
+              />
+              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent pt-10 pb-3 px-3">
+                <p class="font-serif text-amber-300 text-sm sm:text-base font-bold tracking-wide">ॐ नमः शिवाय</p>
+                <p class="text-[11px] text-amber-100/90">Har Har Mahadev • Dwadash Jyotirlinga</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -161,9 +188,7 @@
         <p id="resultCount" class="text-sm font-medium text-stone-600">Showing all 12 sacred shrines</p>
       </div>
 
-      <div id="cardsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Populated dynamically by JS -->
-      </div>
+      <div id="cardsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
 
     <!-- Comprehensive At-A-Glance Reference Table -->
@@ -186,9 +211,7 @@
               <th class="py-3.5 px-4 font-semibold text-right no-print">Planner</th>
             </tr>
           </thead>
-          <tbody id="referenceTableBody" class="divide-y divide-amber-100">
-            <!-- Populated dynamically by JS -->
-          </tbody>
+          <tbody id="referenceTableBody" class="divide-y divide-amber-100"></tbody>
         </table>
       </div>
     </section>
@@ -200,9 +223,7 @@
         <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon-900 mt-1">Popular Regional Jyotirlinga Circuits</h2>
         <p class="text-sm text-stone-600 mt-1">Group nearby Jyotirlingas together into efficient 2-to-5 day road or rail journeys.</p>
       </div>
-      <div id="circuitsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Populated dynamically by JS -->
-      </div>
+      <div id="circuitsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
 
     <!-- Essential Yatra Guidelines -->
@@ -439,13 +460,38 @@
         </div>
         <button onclick="closeCircuitsDrawer()" class="p-2 rounded-lg bg-white/10 hover:bg-white/20 text-white">✕</button>
       </div>
-      <div id="drawerCircuitsList" class="p-6 overflow-y-auto space-y-4 flex-1">
-        <!-- Populated dynamically -->
-      </div>
+      <div id="drawerCircuitsList" class="p-6 overflow-y-auto space-y-4 flex-1"></div>
     </div>
   </div>
 
   <script>
+    function handleShivImageFallback(img) {
+      const parent = img.parentElement;
+      img.remove();
+      const svgFallback = document.createElement("div");
+      svgFallback.className = "w-full h-full flex flex-col items-center justify-center p-6 bg-gradient-to-b from-amber-900/40 via-maroon-900 to-black text-amber-300";
+      svgFallback.innerHTML = `
+        <svg viewBox="0 0 200 220" class="w-40 h-44 text-amber-400 drop-shadow" fill="none" stroke="currentColor" stroke-width="3">
+          <circle cx="100" cy="95" r="78" stroke="rgba(251,191,36,0.28)" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <!-- Trishul -->
+          <line x1="100" y1="22" x2="100" y2="178" stroke-linecap="round"/>
+          <path d="M74 44 C74 72, 126 72, 126 44" stroke-linecap="round"/>
+          <path d="M74 44 L70 53 M74 44 L80 52" stroke-linecap="round"/>
+          <path d="M126 44 L120 52 M126 44 L130 53" stroke-linecap="round"/>
+          <path d="M100 22 L94 34 M100 22 L106 34" stroke-linecap="round"/>
+          <!-- Tripundra (3 Tilak lines) & Third Eye -->
+          <path d="M76 106 Q100 112 124 106" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M78 116 Q100 122 122 116" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M82 126 Q100 132 118 126" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="100" cy="116" r="3.5" fill="#EA580C" stroke="none"/>
+          <!-- Crescent Moon -->
+          <path d="M134 74 A16 16 0 1 1 146 92 A12 12 0 1 0 134 74 Z" fill="currentColor" stroke="none"/>
+        </svg>
+        <span class="text-[11px] text-amber-200/75 mt-1">Upload <code>shivji.jpg</code> to GitHub root to show your photo</span>
+      `;
+      parent.prepend(svgFallback);
+    }
+
     const JYOTIRLINGAS = [
       {
         id: "somnath",

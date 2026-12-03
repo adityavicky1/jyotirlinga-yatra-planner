@@ -133,7 +133,7 @@
             Complete Guide to the 12 Sacred Jyotirlingas of Lord Shiva
           </h1>
           <p class="text-amber-100/90 text-base sm:text-lg leading-relaxed mb-8">
-            Explore all 12 Jyotirlingas on the interactive India map, read Puranic history &amp; darshan timings, and check road distance, train, flight, and hotel booking links from your city.
+            Explore all 12 Jyotirlingas on the full map of India, read Puranic history &amp; darshan timings, and check road distance, train, flight, and hotel booking links from your city.
           </p>
 
           <!-- Search & Filter Bar -->
@@ -189,13 +189,13 @@
   <!-- Main Content -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
 
-    <!-- Interactive India Map Section Showing All 12 Jyotirlingas -->
+    <!-- Interactive Full India Map Section Showing All 12 Jyotirlingas -->
     <section id="india-map-section" class="bg-white rounded-3xl border border-amber-200/90 shadow-sm overflow-hidden">
       <div class="p-6 sm:p-8 border-b border-amber-100 bg-parchment/70 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <span class="text-xs font-bold uppercase tracking-widest text-saffron-600">Sacred Geography of Bharat</span>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon-900 mt-1">All 12 Jyotirlingas on the Map of India</h2>
-          <p class="text-sm text-stone-600 mt-1">Click any numbered Jyotirlinga pin on the map (or select from the legend) to view its shrine photo, exact location on India's map, and road/rail/flight planner.</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon-900 mt-1">All 12 Jyotirlingas on the Full Map of India</h2>
+          <p class="text-sm text-stone-600 mt-1">Click any numbered Jyotirlinga pin on the full India map (or select from the legend) to view its shrine photo, exact location on India's map, and road/rail/flight planner.</p>
         </div>
         <div class="flex items-center gap-2 bg-white px-3.5 py-2 rounded-xl border border-amber-200 text-xs font-semibold text-maroon-900 shrink-0">
           <span class="w-3 h-3 rounded-full bg-saffron-600 inline-block animate-pulse"></span>
@@ -204,10 +204,10 @@
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12">
-        <!-- Left 7 Cols: Interactive India SVG Map with 12 Jyotirlinga Pins & Visual Badges -->
+        <!-- Left 7 Cols: Interactive Full India SVG Map with 12 Jyotirlinga Pins -->
         <div class="lg:col-span-7 p-4 sm:p-6 bg-gradient-to-b from-amber-50/60 via-sandstone to-parchment/50 flex flex-col items-center justify-center relative border-b lg:border-b-0 lg:border-r border-amber-100">
           <div class="w-full max-w-xl relative">
-            <svg id="indiaMainMap" viewBox="0 0 600 660" class="w-full h-auto drop-shadow-sm select-none" aria-label="Map of India showing all 12 Jyotirlingas">
+            <svg id="indiaMainMap" viewBox="0 0 600 660" class="w-full h-auto drop-shadow-sm select-none" aria-label="Full Map of India showing all 12 Jyotirlingas">
               <defs>
                 <linearGradient id="indiaLandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                   <stop offset="0%" stop-color="#FDE68A" />
@@ -235,39 +235,51 @@
               </g>
 
               <!-- Compass Rose -->
-              <g transform="translate(525, 70)" opacity="0.75">
+              <g transform="translate(535, 68)" opacity="0.8">
                 <circle cx="0" cy="0" r="24" fill="#FFF8ED" stroke="#D97706" stroke-width="1.2" />
                 <polygon points="0,-18 4,-4 18,0 4,4 0,18 -4,4 -18,0 -4,-4" fill="#C2410C" />
                 <text x="0" y="-28" text-anchor="middle" font-size="10" font-weight="bold" fill="#5C1916">N</text>
               </g>
 
-              <!-- Stylized India Silhouette -->
+              <!-- Full India Silhouette (Including Complete J&K, Ladakh, Northeast & Island Territories) -->
               <path
-                d="M 205,36 L 235,34 L 258,48 L 274,66 L 265,86 L 285,106 L 276,128 L 296,154 L 328,176 L 368,195 L 408,205 L 444,202 L 468,186 L 494,184 L 516,166 L 542,175 L 552,196 L 534,218 L 536,246 L 518,266 L 505,244 L 490,248 L 478,225 L 446,232 L 434,264 L 424,296 L 404,316 L 386,338 L 362,366 L 328,396 L 294,424 L 280,458 L 274,498 L 266,536 L 252,572 L 234,606 L 218,616 L 204,596 L 188,554 L 172,506 L 158,454 L 146,396 L 142,354 L 114,358 L 84,344 L 68,322 L 88,306 L 106,304 L 86,286 L 104,268 L 128,264 L 122,238 L 142,208 L 168,184 L 184,152 L 194,122 L 186,92 L 196,62 Z"
+                d="M 164,22 L 194,18 L 222,26 L 248,44 L 266,58 L 252,78 L 242,96 L 264,114 L 284,126 L 308,142 L 336,158 L 366,174 L 396,184 L 424,186 L 448,180 L 468,164 L 490,156 L 512,146 L 534,154 L 550,168 L 558,186 L 542,204 L 528,214 L 534,234 L 532,256 L 514,274 L 498,266 L 492,248 L 478,236 L 462,226 L 446,234 L 436,258 L 428,286 L 418,312 L 400,332 L 382,354 L 362,380 L 336,408 L 306,436 L 286,466 L 278,502 L 270,540 L 256,576 L 238,608 L 222,620 L 208,602 L 194,562 L 178,514 L 164,462 L 152,404 L 146,364 L 122,368 L 94,358 L 72,340 L 62,320 L 78,304 L 98,302 L 82,286 L 96,268 L 122,264 L 118,238 L 136,210 L 158,186 L 172,158 L 178,128 L 166,102 L 154,76 L 152,46 Z"
                 fill="url(#indiaLandGrad)"
                 stroke="#B45309"
                 stroke-width="2.5"
                 stroke-linejoin="round"
               />
 
-              <!-- Andaman & Nicobar + Lakshadweep hints -->
-              <ellipse cx="478" cy="515" rx="5" ry="22" fill="#FCD34D" stroke="#B45309" stroke-width="1.2" />
-              <ellipse cx="486" cy="565" rx="4" ry="14" fill="#FCD34D" stroke="#B45309" stroke-width="1.2" />
-              <circle cx="136" cy="552" r="3" fill="#F59E0B" />
-              <circle cx="142" cy="566" r="2.5" fill="#F59E0B" />
+              <!-- Andaman & Nicobar Islands (Bay of Bengal) -->
+              <g fill="#FCD34D" stroke="#B45309" stroke-width="1.3">
+                <ellipse cx="478" cy="488" rx="4.5" ry="14" />
+                <ellipse cx="482" cy="518" rx="4" ry="12" />
+                <ellipse cx="488" cy="548" rx="4.5" ry="15" />
+                <ellipse cx="496" cy="582" rx="3.5" ry="13" />
+              </g>
 
-              <!-- Sea Labels -->
-              <text x="72" y="455" font-size="11" font-weight="700" fill="#9A3412" opacity="0.55" letter-spacing="1.5">ARABIAN SEA</text>
-              <text x="365" y="465" font-size="11" font-weight="700" fill="#9A3412" opacity="0.55" letter-spacing="1.5">BAY OF BENGAL</text>
-              <text x="225" y="644" font-size="11" font-weight="700" fill="#9A3412" opacity="0.55" letter-spacing="1.5" text-anchor="middle">INDIAN OCEAN</text>
+              <!-- Lakshadweep Islands (Arabian Sea) -->
+              <g fill="#F59E0B" stroke="#B45309" stroke-width="0.9">
+                <circle cx="132" cy="536" r="3" />
+                <circle cx="137" cy="552" r="2.8" />
+                <circle cx="143" cy="568" r="2.6" />
+                <circle cx="148" cy="584" r="2.4" />
+              </g>
+
+              <!-- Sea & Territory Labels -->
+              <text x="68" y="455" font-size="11" font-weight="700" fill="#9A3412" opacity="0.55" letter-spacing="1.5">ARABIAN SEA</text>
+              <text x="362" y="465" font-size="11" font-weight="700" fill="#9A3412" opacity="0.55" letter-spacing="1.5">BAY OF BENGAL</text>
+              <text x="225" y="646" font-size="11" font-weight="700" fill="#9A3412" opacity="0.55" letter-spacing="1.5" text-anchor="middle">INDIAN OCEAN</text>
+              <text x="488" y="608" font-size="8.5" font-weight="700" fill="#9A3412" opacity="0.65" text-anchor="middle">A &amp; N ISLANDS</text>
+              <text x="142" y="602" font-size="8.5" font-weight="700" fill="#9A3412" opacity="0.65" text-anchor="middle">LAKSHADWEEP</text>
 
               <!-- Sacred Circuit Dashed Connectors -->
               <g stroke="#9A3412" stroke-width="1.3" stroke-dasharray="3 3" opacity="0.45" fill="none">
-                <path d="M 86,308 L 104,344" />
-                <path d="M 164,364 L 204,368 L 170,400" />
-                <path d="M 206,294 L 208,324" />
-                <path d="M 336,222 L 414,244" />
-                <path d="M 244,458 L 246,594" />
+                <path d="M 80,316 L 100,352" />
+                <path d="M 164,372 L 206,376 L 172,408" />
+                <path d="M 208,302 L 210,332" />
+                <path d="M 338,226 L 414,248" />
+                <path d="M 246,466 L 248,602" />
               </g>
 
               <!-- Pins Layer (populated by JS) -->
@@ -375,7 +387,7 @@
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
       <div>
         <span class="font-serif font-bold text-white text-base">ॐ Namah Shivaya</span>
-        <p class="mt-1 text-amber-200/70">Dwadash Jyotirlinga Spiritual Reference, India Map &amp; Travel Connectivity Portal.</p>
+        <p class="mt-1 text-amber-200/70">Dwadash Jyotirlinga Spiritual Reference, Full India Map &amp; Travel Connectivity Portal.</p>
       </div>
       <p class="text-amber-200/70 text-center sm:text-right">
         Always verify seasonal temple opening dates (especially Kedarnath) and IRCTC/airline schedules before departure.
@@ -407,13 +419,13 @@
       <!-- Modal Navigation Tabs -->
       <div class="bg-parchment px-6 border-b border-amber-200 flex gap-2 overflow-x-auto shrink-0">
         <button onclick="switchModalTab('guide')" id="tab-guide" class="modal-tab active py-3.5 px-4 text-xs sm:text-sm font-bold border-b-2 border-saffron-600 text-maroon-900 whitespace-nowrap">
-          1. Shrine Photo, Map &amp; Story
+1. Shrine Photo, Map &amp; Story
         </button>
         <button onclick="switchModalTab('travel')" id="tab-travel" class="modal-tab py-3.5 px-4 text-xs sm:text-sm font-bold border-b-2 border-transparent text-stone-600 hover:text-maroon-900 whitespace-nowrap">
-          2. Road Distance, Rail &amp; Flight
+2. Road Distance, Rail &amp; Flight
         </button>
         <button onclick="switchModalTab('hotels')" id="tab-hotels" class="modal-tab py-3.5 px-4 text-xs sm:text-sm font-bold border-b-2 border-transparent text-stone-600 hover:text-maroon-900 whitespace-nowrap">
-          3. Hotel &amp; Dharamshala Search
+3. Hotel &amp; Dharamshala Search
         </button>
       </div>
 
@@ -421,7 +433,7 @@
       <div class="p-6 overflow-y-auto space-y-6 flex-1" id="modalBody">
         <!-- Tab 1: Shrine Photo, India Map Position & Darshan Guide -->
         <div id="panel-guide" class="space-y-5">
-          <!-- Visual Showcase: Jyotirlinga Photo + India Map Location -->
+          <!-- Visual Showcase: Jyotirlinga Photo + Full India Map Location -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <!-- Left: Jyotirlinga Shrine Photo Card -->
             <div class="bg-white rounded-2xl border border-amber-200 overflow-hidden shadow-xs flex flex-col">
@@ -434,21 +446,23 @@
               </div>
             </div>
 
-            <!-- Right: Exact Location Highlighted on India Map -->
+            <!-- Right: Exact Location Highlighted on Full India Map -->
             <div class="bg-white rounded-2xl border border-amber-200 overflow-hidden shadow-xs flex flex-col">
               <div class="px-4 py-2.5 bg-parchment/80 border-b border-amber-100 flex items-center justify-between">
-                <span class="text-xs font-bold uppercase tracking-wider text-maroon-900">Location on India Map</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-maroon-900">Location on Full India Map</span>
                 <span id="modalCoordsBadge" class="font-mono text-[11px] font-semibold text-stone-600">20.88° N, 70.40° E</span>
               </div>
               <div class="relative h-56 bg-amber-50/70 flex items-center justify-center p-2">
                 <svg id="modalMiniIndiaMap" viewBox="0 0 600 660" class="h-full w-auto drop-shadow-xs">
                   <path
-                    d="M 205,36 L 235,34 L 258,48 L 274,66 L 265,86 L 285,106 L 276,128 L 296,154 L 328,176 L 368,195 L 408,205 L 444,202 L 468,186 L 494,184 L 516,166 L 542,175 L 552,196 L 534,218 L 536,246 L 518,266 L 505,244 L 490,248 L 478,225 L 446,232 L 434,264 L 424,296 L 404,316 L 386,338 L 362,366 L 328,396 L 294,424 L 280,458 L 274,498 L 266,536 L 252,572 L 234,606 L 218,616 L 204,596 L 188,554 L 172,506 L 158,454 L 146,396 L 142,354 L 114,358 L 84,344 L 68,322 L 88,306 L 106,304 L 86,286 L 104,268 L 128,264 L 122,238 L 142,208 L 168,184 L 184,152 L 194,122 L 186,92 L 196,62 Z"
+                    d="M 164,22 L 194,18 L 222,26 L 248,44 L 266,58 L 252,78 L 242,96 L 264,114 L 284,126 L 308,142 L 336,158 L 366,174 L 396,184 L 424,186 L 448,180 L 468,164 L 490,156 L 512,146 L 534,154 L 550,168 L 558,186 L 542,204 L 528,214 L 534,234 L 532,256 L 514,274 L 498,266 L 492,248 L 478,236 L 462,226 L 446,234 L 436,258 L 428,286 L 418,312 L 400,332 L 382,354 L 362,380 L 336,408 L 306,436 L 286,466 L 278,502 L 270,540 L 256,576 L 238,608 L 222,620 L 208,602 L 194,562 L 178,514 L 164,462 L 152,404 L 146,364 L 122,368 L 94,358 L 72,340 L 62,320 L 78,304 L 98,302 L 82,286 L 96,268 L 122,264 L 118,238 L 136,210 L 158,186 L 172,158 L 178,128 L 166,102 L 154,76 L 152,46 Z"
                     fill="#FDE68A"
                     stroke="#B45309"
                     stroke-width="3"
                     stroke-linejoin="round"
                   />
+                  <ellipse cx="484" cy="532" rx="5" ry="38" fill="#FCD34D" stroke="#B45309" stroke-width="1.4" />
+                  <circle cx="138" cy="555" r="3.5" fill="#F59E0B" stroke="#B45309" stroke-width="1" />
                   <g id="modalMiniMapPins"></g>
                 </svg>
                 <a id="btnGoogleMapsPin" href="#" target="_blank" rel="noopener noreferrer" class="absolute bottom-2.5 right-2.5 px-2.5 py-1.5 rounded-lg bg-maroon-900/90 hover:bg-maroon-900 text-amber-50 text-[11px] font-bold shadow">
@@ -683,7 +697,6 @@
       parent.prepend(svgFallback);
     }
 
-    // Generates bespoke Jyotirlinga temple + sacred lingam SVG artwork when local <id>.jpg is not uploaded
     function buildShrineIllustrationSVG(shrine, compact = false) {
       const palettes = {
         West: { sky1: "#7C2D12", sky2: "#EA580C", accent: "#FBBF24" },
@@ -704,10 +717,8 @@
             </defs>
             <rect width="64" height="64" fill="url(#g-${shrine.id})" />
             <circle cx="32" cy="24" r="16" fill="${p.accent}" opacity="0.22" />
-            <!-- Temple Shikhara -->
             <path d="M20 44 L32 14 L44 44 Z" fill="#FDE68A" opacity="0.9" />
             <line x1="32" y1="8" x2="32" y2="14" stroke="#FFF" stroke-width="2" />
-            <!-- Sacred Lingam -->
             <rect x="25" y="34" width="14" height="14" rx="7" fill="#291D18" stroke="#FBBF24" stroke-width="1.5" />
             <ellipse cx="32" cy="48" rx="14" ry="4" fill="#D97706" />
             <path d="M28 39 Q32 41 36 39" stroke="#FFF" stroke-width="1.2" fill="none" />
@@ -729,28 +740,20 @@
           </defs>
           <rect width="420" height="240" fill="url(#bg-${shrine.id})" />
           <circle cx="210" cy="110" r="105" fill="url(#aura-${shrine.id})" />
-
-          <!-- Temple Arch & Gopuram Silhouette -->
           <path d="M125 205 L125 115 Q210 35 295 115 L295 205 Z" fill="none" stroke="#FBBF24" stroke-width="2.5" opacity="0.65" />
           <path d="M150 205 L210 52 L270 205 Z" fill="#FDE68A" opacity="0.16" />
           <line x1="210" y1="30" x2="210" y2="52" stroke="#FBBF24" stroke-width="3" />
           <polygon points="210,32 226,38 210,44" fill="#EA580C" />
-
-          <!-- Sacred Jyotirlinga & Peetham -->
           <ellipse cx="210" cy="184" rx="68" ry="14" fill="#9A3412" stroke="#FBBF24" stroke-width="2" />
           <rect x="184" y="114" width="52" height="68" rx="26" fill="#1C1917" stroke="#FBBF24" stroke-width="2.2" />
-          <!-- Tripundra & Third Eye -->
           <path d="M194 136 Q210 142 226 136" stroke="#FFFBEB" stroke-width="3" fill="none" stroke-linecap="round" />
           <path d="M195 144 Q210 150 225 144" stroke="#FFFBEB" stroke-width="3" fill="none" stroke-linecap="round" />
           <path d="M197 152 Q210 158 223 152" stroke="#FFFBEB" stroke-width="3" fill="none" stroke-linecap="round" />
           <circle cx="210" cy="144" r="3.5" fill="#EA580C" />
-
-          <!-- Diya Lamps -->
           <ellipse cx="122" cy="192" rx="12" ry="5" fill="#D97706" />
           <path d="M122 175 Q128 184 122 189 Q116 184 122 175 Z" fill="#FEF08A" />
           <ellipse cx="298" cy="192" rx="12" ry="5" fill="#D97706" />
           <path d="M298 175 Q304 184 298 189 Q292 184 298 175 Z" fill="#FEF08A" />
-
           <text x="210" y="224" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="13" font-weight="700" fill="#FEF3C7">
             ${shrine.name} • ${shrine.state}
           </text>
@@ -791,8 +794,8 @@
         city: "Prabhas Patan, Veraval",
         state: "Gujarat",
         region: "West",
-        mapX: 104,
-        mapY: 344,
+        mapX: 100,
+        mapY: 352,
         lat: 20.8880,
         lon: 70.4012,
         tagline: "The Eternal Shrine on the Arabian Sea",
@@ -822,8 +825,8 @@
         city: "Srisailam, Nandyal District",
         state: "Andhra Pradesh",
         region: "South",
-        mapX: 244,
-        mapY: 458,
+        mapX: 246,
+        mapY: 466,
         lat: 16.0733,
         lon: 78.8687,
         tagline: "Kailash of the South on Nallamala Hills",
@@ -853,8 +856,8 @@
         city: "Ujjain",
         state: "Madhya Pradesh",
         region: "Central",
-        mapX: 206,
-        mapY: 294,
+        mapX: 208,
+        mapY: 302,
         lat: 23.1828,
         lon: 75.7682,
         tagline: "The Dakshinamukhi Lord of Time & Eternity",
@@ -884,8 +887,8 @@
         city: "Mandhata Island, Khandwa District",
         state: "Madhya Pradesh",
         region: "Central",
-        mapX: 208,
-        mapY: 324,
+        mapX: 210,
+        mapY: 332,
         lat: 22.2455,
         lon: 76.1511,
         tagline: "Sacred Island Shaped Like the Cosmic Symbol 'Om'",
@@ -916,7 +919,7 @@
         state: "Jharkhand",
         region: "East",
         mapX: 414,
-        mapY: 244,
+        mapY: 248,
         lat: 24.4925,
         lon: 86.7000,
         tagline: "Baba Dham — Lord of Healing & Devotion",
@@ -946,8 +949,8 @@
         city: "Khed Taluka, Pune District",
         state: "Maharashtra",
         region: "West",
-        mapX: 170,
-        mapY: 400,
+        mapX: 172,
+        mapY: 408,
         lat: 19.0721,
         lon: 73.5356,
         tagline: "Sahyadri Forest Sanctuary at the Source of River Bhima",
@@ -977,8 +980,8 @@
         city: "Rameswaram, Pamban Island",
         state: "Tamil Nadu",
         region: "South",
-        mapX: 246,
-        mapY: 594,
+        mapX: 248,
+        mapY: 602,
         lat: 9.2881,
         lon: 79.3174,
         tagline: "Sacred Island Shrine of Lord Rama's Consecration",
@@ -1008,8 +1011,8 @@
         city: "Daarukavanam, Near Dwarka",
         state: "Gujarat",
         region: "West",
-        mapX: 86,
-        mapY: 308,
+        mapX: 80,
+        mapY: 316,
         lat: 22.3358,
         lon: 69.0869,
         tagline: "Protector from All Poisons & Negativity",
@@ -1039,8 +1042,8 @@
         city: "Varanasi (Kashi)",
         state: "Uttar Pradesh",
         region: "North",
-        mapX: 336,
-        mapY: 222,
+        mapX: 338,
+        mapY: 226,
         lat: 25.3109,
         lon: 83.0107,
         tagline: "Lord of the Universe in the Eternal City of Light",
@@ -1071,7 +1074,7 @@
         state: "Maharashtra",
         region: "West",
         mapX: 164,
-        mapY: 364,
+        mapY: 372,
         lat: 19.9322,
         lon: 73.5307,
         tagline: "Three-Faced Jyotirlinga at the Origin of River Godavari",
@@ -1101,8 +1104,8 @@
         city: "Rudraprayag District (Garhwal Himalayas)",
         state: "Uttarakhand",
         region: "North",
-        mapX: 266,
-        mapY: 132,
+        mapX: 256,
+        mapY: 138,
         lat: 30.7352,
         lon: 79.0669,
         tagline: "Highest Himalayan Jyotirlinga Amidst Snow Peaks",
@@ -1132,8 +1135,8 @@
         city: "Verul (Ellora), Chhatrapati Sambhajinagar",
         state: "Maharashtra",
         region: "West",
-        mapX: 204,
-        mapY: 368,
+        mapX: 206,
+        mapY: 376,
         lat: 20.0249,
         lon: 75.1698,
         tagline: "The Twelfth Jyotirlinga Beside World-Heritage Ellora Caves",
@@ -1222,7 +1225,6 @@
       const pinsLayer = document.getElementById("indiaMapPinsLayer");
       const legendGrid = document.getElementById("mapLegendGrid");
 
-      // Label placement offsets so nearby shrines (e.g., Mahakal/Omkareshwar, Trimbak/Grishneshwar/Bhimashankar) never overlap
       const labelOffsets = {
         somnath: { dx: 0, dy: 24, anchor: "middle" },
         mallikarjuna: { dx: 16, dy: 4, anchor: "start" },
@@ -1400,7 +1402,6 @@
       updateBookingLinks();
     }
 
-    // Haversine great-circle * 1.24 road winding factor for realistic Indian highway distance & drive time
     function computeRoadEstimate(originName, shrine) {
       const key = originName.trim().toLowerCase();
       const orig = ORIGIN_COORDS[key];
@@ -1433,7 +1434,6 @@
     }
 
     function renderModalShrineVisuals(shrine) {
-      // 1. Shrine Photo Box: tries <shrine.id>.jpg first, falls back cleanly to custom Jyotirlinga SVG artwork
       const photoBox = document.getElementById("modalShrinePhotoBox");
       photoBox.innerHTML = "";
       const img = document.createElement("img");
@@ -1445,7 +1445,6 @@
       };
       photoBox.appendChild(img);
 
-      // 2. Mini India Map Locator highlighting selected shrine vs other 11
       const miniMapGroup = document.getElementById("modalMiniMapPins");
       miniMapGroup.innerHTML = JYOTIRLINGAS.map((item) => {
         const isSelected = item.id === shrine.id;
@@ -1546,7 +1545,6 @@
       const railDest = encodeURIComponent(currentShrine.railStation.split("/")[0].trim());
       const airDest = encodeURIComponent(currentShrine.airport.split("/")[0].trim());
 
-      // Road distance & route update
       const roadEst = computeRoadEstimate(rawOrigin, currentShrine);
       document.getElementById("modalRoadBadge").textContent = roadEst.distanceLabel;
       document.getElementById("modalRoadHeading").textContent = `${rawOrigin} → ${currentShrine.shortName}`;
@@ -1554,7 +1552,6 @@
       document.getElementById("btnGoogleDirections").href =
         `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${encodeURIComponent(currentShrine.name + ", " + currentShrine.state)}&travelmode=driving`;
 
-      // Rail & Flight links
       document.getElementById("btnConfirmTkt").href =
         `https://www.google.com/search?q=trains+from+${origin}+to+${railDest}+on+${travelDate}`;
 
@@ -1564,7 +1561,6 @@
       document.getElementById("btnSkyscanner").href =
         `https://www.skyscanner.co.in/transport/flights-from/${origin.toLowerCase()}/?oym=${travelDate.slice(0, 7).replace("-", "")}`;
 
-      // Hotel links
       document.getElementById("btnGoogleHotels").href =
         `https://www.google.com/travel/hotels/${destCity}?q=hotels+near+${encodeURIComponent(currentShrine.name)}&checkin=${checkIn}&checkout=${checkOut}&adults=${guests}`;
 
